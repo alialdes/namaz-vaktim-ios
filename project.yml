@@ -16,6 +16,7 @@ targets:
     platform: iOS
     sources:
       - path: Kaynak
+      - path: Ortak
       - path: Veri
       - path: Varlik
     settings:
@@ -24,6 +25,12 @@ targets:
         PRODUCT_NAME: NamazVaktim
         ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
         GENERATE_INFOPLIST_FILE: NO
+    dependencies:
+      - target: NamazWidget
+    entitlements:
+      path: Destek/Uygulama.entitlements
+      properties:
+        com.apple.security.application-groups: [group.com.huzur.namazvakitleri]
     info:
       path: Destek/Info.plist
       properties:
@@ -36,6 +43,29 @@ targets:
         UIBackgroundModes: [audio]
         ITSAppUsesNonExemptEncryption: false
         NSLocationWhenInUseUsageDescription: Kıble yönünü bulunduğunuz yere göre hesaplamak için konumunuz kullanılır.
+  NamazWidget:
+    type: app-extension
+    platform: iOS
+    sources:
+      - path: Widget
+      - path: Ortak
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.huzur.namazvakitleri.widget
+        GENERATE_INFOPLIST_FILE: NO
+        SKIP_INSTALL: YES
+    entitlements:
+      path: Destek/Widget.entitlements
+      properties:
+        com.apple.security.application-groups: [group.com.huzur.namazvakitleri]
+    info:
+      path: Destek/Widget-Info.plist
+      properties:
+        CFBundleDisplayName: Namaz Vaktim
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.widgetkit-extension
 schemes:
   NamazVaktim:
     build:

@@ -38,7 +38,9 @@ struct Kok: View {
     var body: some View {
         ZStack {
             Zemin.ignoresSafeArea()
-            if kurulum {
+            if ayar.yazi("testEkran") == "widget" {
+                WidgetOnizleme()
+            } else if kurulum {
                 BolgeKurulumu { kurulum = false }
             } else if secim || ayar.konum == nil {
                 KonumSecici(kapatilabilir: ayar.konum != nil, onSec: { k in
@@ -111,5 +113,33 @@ struct Kok: View {
             .opacity(gezinti.sekme == i ? 1 : 0)
             .allowsHitTesting(gezinti.sekme == i)
             .accessibilityHidden(gezinti.sekme != i)
+    }
+}
+
+/// Deneme için: widget görünümlerini uygulama içinde gösterir.
+struct WidgetOnizleme: View {
+    var body: some View {
+        let d = ornek()
+        VStack(spacing: 20) {
+            WidgetOrta(d: d).padding(12).frame(width: 338, height: 158).background(widgetRengi(d.renk))
+                .clipShape(RoundedRectangle(cornerRadius: 22, style: .continuous))
+            HStack(spacing: 20) {
+                WidgetKucuk(d: d).padding(12).frame(width: 158, height: 158).background(widgetRengi(d.renk))
+                    .clipShape(RoundedRectangle(cornerRadius: 22, style: .continuous))
+                WidgetKucuk(d: WidgetVeri.bosDurum()).padding(12).frame(width: 158, height: 158).background(widgetRengi(d.renk))
+                    .clipShape(RoundedRectangle(cornerRadius: 22, style: .continuous))
+            }
+            WidgetKilit(d: d).padding(8).frame(width: 170, height: 72).foregroundColor(.white).background(Color.black)
+                .clipShape(RoundedRectangle(cornerRadius: 12, style: .continuous))
+        }
+    }
+
+    private func ornek() -> WidgetDurum {
+        Zamanlayici.kur()
+        if let ilk = WidgetVeri.anlar(Date(), WidgetVeri.gunler()).first { return WidgetVeri.durum(ilk.0, ilk.1) }
+        var d = WidgetDurum()
+        d.baslik = "Akşam Vakti"; d.kisaAd = "Akşam"; d.saat = "17:42"; d.kalanBaslik = "Kalan Süre (örnek)"
+        d.hedef = Date().addingTimeInterval(3725); d.bos = false
+        return d
     }
 }

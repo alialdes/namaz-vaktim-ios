@@ -1,2 +1,8 @@
-kurulum|6|KURULUM
 vakitler|12|-testSekme 0
+kible|6|-testSekme 1
+kuran|10|-testSekme 2
+kesfet|6|-testSekme 3
+ayarlar|6|-testSekme 4
+widget|6|-testEkran widget
+tema|8|-testSekme 0 -tema 4
+ingilizce|8|-testSekme 4 -dil en

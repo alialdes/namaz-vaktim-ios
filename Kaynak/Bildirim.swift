@@ -6,9 +6,6 @@ import WidgetKit
 
 let HATIRLATMA_SECENEKLERI = [0, 5, 10, 15, 30, 45]
 
-/// Uygulama ile widget'ın ortak kullandığı alan.
-let ORTAK_GRUP = "group.com.huzur.namazvakitleri"
-
 /// Vakit hatırlatıcıları. iOS'ta bildirimler önceden planlanır (en çok 64 adet);
 /// uygulama her açıldığında ve ayar değiştiğinde yeniden kurulur.
 enum Zamanlayici {
@@ -61,9 +58,11 @@ enum Zamanlayici {
         ud.set(satirlar.joined(separator: "\n"), forKey: "gunler")
         ud.set(konum.baslik, forKey: "konum")
         ud.set(VAKIT_ADLARI, forKey: "adlar")
-        ud.set(Ayar.s.dil, forKey: "dil")
+        ud.set(VAKIT_ADLARI.map { c("\($0) Vakti", $0) }, forKey: "basliklar")
+        ud.set(c("Kalan Süre", "Time left"), forKey: "kalan")
+        ud.set(c("Vakitler için uygulamayı açın", "Open the app for prayer times"), forKey: "bosYazi")
         ud.set(Ayar.s.sayi("widgetRenk", 0), forKey: "widgetRenk")
-        ud.set(Int(Tema.p.koyu ? 0x2A3B30 : 0x4A6B55), forKey: "temaRenk")
+        ud.set(Int(0xFF000000 | Tema.anaHex[min(max(Ayar.s.tema, 0), Tema.anaHex.count - 1)]), forKey: "temaRenk")
         #if canImport(WidgetKit)
         WidgetCenter.shared.reloadAllTimelines()
         #endif

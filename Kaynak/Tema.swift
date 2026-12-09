@@ -52,6 +52,8 @@ enum Tema {
               cizgi: Color(hex: 0x24364F), metin: Color(hex: 0xF1EAD8), soluk: Color(hex: 0xA9A58F), ikonZemin: Color(hex: 0x1C2E47),
               vurgu: Color(hex: 0x6B5A16), koyu: true, desen: 3, besmele: true)
     ]
+    /// Temaların ana rengi (widget için).
+    static let anaHex: [UInt32] = [0x4A6B55, 0x5F8F6F, 0x0E7C86, 0x7A4B2A, 0x8E1B2C, 0x1E7F68]
     static var p: Palet { liste[min(max(Ayar.s.tema, 0), liste.count - 1)] }
 }
 

@@ -317,3 +317,10 @@ HOME SCREEN	الشاشة الرئيسية
 LOCK SCREEN	شاشة القفل
 Widget background: {0}	خلفية الودجت: {0}
 ✓ Target reached: {0}	✓ اكتمل الهدف: {0}
+Prayer times: Diyanet (all countries, via ezanvakti.emushaf.net). Data is stored on the device.\n\nTranslations: Diyanet Vakfı, Saheeh International, Abdullah Basmeih (downloaded from the open quran-api repository).\n\nVerse audio: everyayah.com. Word meanings: quran.com, quranwbw.com. Place coordinates: Open-Meteo. Nearby mosques: OpenStreetMap data.	مواقيت الصلاة: Diyanet (جميع الدول، عبر ezanvakti.emushaf.net). تُحفظ البيانات على الجهاز.\n\nالترجمات: Diyanet Vakfı و Saheeh International و Abdullah Basmeih (منزّلة من مستودع quran-api المفتوح).\n\nصوت الآيات: everyayah.com. معاني الكلمات: quran.com. إحداثيات الأماكن: Open-Meteo. المساجد القريبة: بيانات OpenStreetMap.
+Plays the adhan with the notification for the prayers enabled above (except sunrise). On iPhone a notification sound lasts at most 30 seconds; silent when the phone is muted.	يُرفع الأذان مع الإشعار للصلوات المفعّلة أعلاه (عدا الشروق). على iPhone لا يتجاوز صوت الإشعار 30 ثانية؛ ولا يعمل عندما يكون الهاتف صامتًا.
+To add it, long-press an empty area of the home screen, tap Edit (+) at the top and choose Namaz Vaktim.	للإضافة، اضغط مطولًا على مساحة فارغة في الشاشة الرئيسية، ثم اضغط على تحرير (+) في الأعلى واختر Namaz Vaktim.
+Long-press the lock screen, tap Customize and add Namaz Vaktim to the widget area. The next prayer and the time left appear on the lock screen.	اضغط مطولًا على شاشة القفل، ثم اضغط على تخصيص وأضف Namaz Vaktim إلى منطقة الأدوات. تظهر الصلاة التالية والوقت المتبقي على شاشة القفل.
+Reminders are scheduled in advance. Open the app every few days so the following days are scheduled too.	تُجدول التذكيرات مسبقًا. افتح التطبيق كل بضعة أيام لتُجدول الأيام التالية أيضًا.
+Location access is off. Allow location for this app in Settings.	الوصول إلى الموقع متوقف. اسمح لهذا التطبيق بالموقع من الإعدادات.
+Open Settings	فتح الإعدادات

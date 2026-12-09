@@ -317,3 +317,10 @@ HOME SCREEN	ГЛАВНЫЙ ЭКРАН
 LOCK SCREEN	ЭКРАН БЛОКИРОВКИ
 Widget background: {0}	Фон виджета: {0}
 ✓ Target reached: {0}	✓ Цель достигнута: {0}
+Prayer times: Diyanet (all countries, via ezanvakti.emushaf.net). Data is stored on the device.\n\nTranslations: Diyanet Vakfı, Saheeh International, Abdullah Basmeih (downloaded from the open quran-api repository).\n\nVerse audio: everyayah.com. Word meanings: quran.com, quranwbw.com. Place coordinates: Open-Meteo. Nearby mosques: OpenStreetMap data.	Время намазов: Diyanet (все страны, через ezanvakti.emushaf.net). Данные хранятся на устройстве.\n\nПереводы смыслов: Diyanet Vakfı, Saheeh International, Abdullah Basmeih (загружаются из открытого репозитория quran-api).\n\nАудио аятов: everyayah.com. Значения слов: quran.com. Координаты мест: Open-Meteo. Мечети рядом: данные OpenStreetMap.
+Plays the adhan with the notification for the prayers enabled above (except sunrise). On iPhone a notification sound lasts at most 30 seconds; silent when the phone is muted.	Воспроизводит азан вместе с уведомлением для включённых выше намазов (кроме восхода). На iPhone звук уведомления длится не более 30 секунд; не звучит, если телефон в беззвучном режиме.
+To add it, long-press an empty area of the home screen, tap Edit (+) at the top and choose Namaz Vaktim.	Чтобы добавить, нажмите и удерживайте пустое место на главном экране, коснитесь «Изменить» (+) вверху и выберите Namaz Vaktim.
+Long-press the lock screen, tap Customize and add Namaz Vaktim to the widget area. The next prayer and the time left appear on the lock screen.	Нажмите и удерживайте экран блокировки, коснитесь «Настроить» и добавьте Namaz Vaktim в область виджетов. Следующий намаз и оставшееся время появятся на экране блокировки.
+Reminders are scheduled in advance. Open the app every few days so the following days are scheduled too.	Напоминания планируются заранее. Открывайте приложение раз в несколько дней, чтобы были запланированы и следующие дни.
+Location access is off. Allow location for this app in Settings.	Доступ к геопозиции выключен. Разрешите его для приложения в Настройках.
+Open Settings	Открыть Настройки
