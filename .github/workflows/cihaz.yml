@@ -1,0 +1,22 @@
+name: Telefona kur
+on:
+  workflow_dispatch:
+  push:
+    branches: [cihaz]
+permissions:
+  contents: write
+jobs:
+  cihaz:
+    runs-on: macos-15-intel
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: Telefon icin imzala
+        env:
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+          TEAM_ID: ${{ secrets.TEAM_ID }}
+          CIHAZ_UDID: ${{ secrets.CIHAZ_UDID }}
+          GH_TOKEN: ${{ github.token }}
+        run: bash ci/cihaz.sh
