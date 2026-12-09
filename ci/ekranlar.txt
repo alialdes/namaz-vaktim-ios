@@ -1,8 +1,14 @@
-vakitler|12|-testSekme 0
-kible|6|-testSekme 1
-kuran|10|-testSekme 2
-kesfet|6|-testSekme 3
-ayarlar|6|-testSekme 4
-widget|6|-testEkran widget
-tema|8|-testSekme 0 -tema 4
-ingilizce|8|-testSekme 4 -dil en
+mushaf-tr|12|-testSekme 2 -kuranArapca YES -mushafSayfa 3
+mushaf-medine|12|-testSekme 2 -kuranArapca YES -mushafSayfa 50 -mushafHat 0
+meal|25|-testSekme 2 -testMeal 1
+sure|10|-testSekme 2 -testSure 36
+camiler|6|-testSekme 3 -testKesfet 1
+radyo|6|-testSekme 3 -testKesfet 2
+hicri|6|-testSekme 3 -testKesfet 3
+seslimeal|8|-testSekme 3 -testKesfet 4
+zikir|6|-testSekme 3 -testKesfet 5
+ramazan|6|-testSekme 3 -testKesfet 6
+cizelge|6|-testSekme 3 -testKesfet 7
+dualar|6|-testSekme 3 -testKesfet 8
+hatim|6|-testSekme 3 -testKesfet 9
+arapca|8|-testSekme 3 -dil ar

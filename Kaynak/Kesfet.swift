@@ -97,7 +97,7 @@ private struct KesfetBirakici: DropDelegate {
 struct KesfetEkrani: View {
     let konum: Konum
     @EnvironmentObject var ayar: Ayar
-    @State private var sayfa = 0
+    @State private var sayfa = Ayar.s.sayi("testKesfet", 0)
     @State private var sira: [Int] = kesfetSirasiOku()
     @State private var suruklenen: Int? = nil
 

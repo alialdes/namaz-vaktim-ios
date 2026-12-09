@@ -292,11 +292,11 @@ struct KuranEkrani: View {
     @State private var hazir: Bool? = nil
     @State private var indiriliyor = false
     @State private var hata = false
-    @State private var indirIstegi = 0
-    @State private var indirilecek = false
+    @State private var indirIstegi = Ayar.s.sayi("testMeal", 0)
+    @State private var indirilecek = Ayar.s.sayi("testMeal", 0) > 0
     @State private var sorgu = ""
     @State private var sonuc: [Ayet]? = nil
-    @State private var acikSure = 0
+    @State private var acikSure = Ayar.s.sayi("testSure", 0)
     @State private var acikAyet = 1
     @State private var vurguluAyet = 0
     @State private var sayilar: [Int: Int] = [:]
