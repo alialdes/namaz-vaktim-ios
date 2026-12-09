@@ -21,3 +21,17 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: bash ci/yayimla.sh
+  ipa:
+    runs-on: macos-15-intel
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - name: Telefon icin derle
+        run: bash ci/ipa.sh
+      - name: Yayimla
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release delete ios-son -y --cleanup-tag || true
+          sleep 5
+          gh release create ios-son NamazVaktim.ipa --target "$GITHUB_SHA" --title "Namaz Vaktim iOS (imzasiz)" --notes "Imzasiz IPA. Telefona kurmak icin kendi Apple hesabinizla imzalanmasi gerekir."
