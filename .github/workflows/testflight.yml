@@ -1,0 +1,18 @@
+name: TestFlight
+on:
+  workflow_dispatch:
+  push:
+    branches: [testflight]
+jobs:
+  yukle:
+    runs-on: macos-15-intel
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: Imzala ve TestFlight'a yukle
+        env:
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+          TEAM_ID: ${{ secrets.TEAM_ID }}
+        run: bash ci/testflight.sh
