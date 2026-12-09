@@ -1,0 +1,319 @@
+Lock screen countdown	Отсчёт на экране блокировки
+Shows the time left until the next prayer in notifications and on the lock screen	Показывает время до следующего намаза в уведомлениях и на экране блокировки
+Prayer reminders	Напоминания о намазе
+Notifies you when a prayer time begins, or shortly before	Уведомляет о наступлении времени намаза или незадолго до него
+Prayer time with adhan	Время намаза с азаном
+Plays the adhan when a prayer time begins	Воспроизводит азан при наступлении времени намаза
+Prayer	Намаз
+It is time for {0}	Время намаза: {0}
+{0} minutes until {1}	{1} через {0} мин
+Tap to choose a location	Нажмите, чтобы выбрать место
+Tap to update	Нажмите, чтобы обновить
+Time until {0}	Осталось до: {0}
+Until {0}	До: {0}
+Surah {0}	Сура {0}
+Dhikr counter	Счётчик зикра
+Tap the circle to count	Нажимайте на круг для счёта
+Total: {0} · Rounds: {1}	Всего: {0} · Кругов: {1}
+Total: {0}	Всего: {0}
+Target:	Цель:
+Free	Без цели
+Reset	Сброс
+Ramadan	Рамадан
+Day {0} of Ramadan	{0}-й день Рамадана
+{0} days to Ramadan · {1}	До Рамадана: {0} дн. · {1}
+Time left for suhoor	До конца сухура
+Time until iftar	До ифтара
+Time until tomorrow's imsak	До завтрашнего имсака
+Imsak 	Имсак 
+Iftar 	Ифтар 
+Fasting tracker · Ramadan {0}	Учёт поста · Рамадан {0}
+Fasted: {0} / {1} days	Дней поста: {0} / {1}
+Tap the days you fasted.	Отмечайте дни, когда вы постились.
+Ramadan timetable	Расписание Рамадана
+Imsak and iftar · coming days	Имсак и ифтар · ближайшие дни
+The Ramadan timetable appears here as Ramadan approaches.	Расписание Рамадана появится здесь с приближением Рамадана.
+Date	Дата
+Monthly timetable	Расписание на месяц
+ · {0} days	 · {0} дн.
+Share	Поделиться
+No saved times. Open the Times screen and try again.	Нет сохранённого расписания. Откройте экран «Время» и попробуйте снова.
+A new version is available	Доступна новая версия
+Version {0} · you have {1}	Версия {0} · у вас {1}
+Downloading… {0}%	Загрузка… {0}%
+Download failed. Check your internet connection and try again.	Не удалось загрузить. Проверьте подключение к интернету и попробуйте снова.
+When the download finishes, Android asks you to confirm the installation; your settings and downloads are kept.	После загрузки Android попросит подтвердить установку; настройки и загруженные данные сохранятся.
+Later	Позже
+Update	Обновить
+Version {0}	Версия {0}
+Checking…	Проверка…
+New version available: {0}	Доступна новая версия: {0}
+The app is up to date.	Установлена последняя версия.
+Could not check. Check your internet connection.	Не удалось проверить. Проверьте подключение к интернету.
+The update address has not been set yet.	Адрес обновлений ещё не задан.
+New versions are checked automatically at start.	Новые версии проверяются автоматически при запуске.
+Check	Проверить
+Location not found. Try again outdoors.	Не удалось определить местоположение. Попробуйте ещё раз на улице.
+Location permission was not granted.	Нет разрешения на доступ к местоположению.
+The phone's location (GPS) is turned off.	Геолокация (GPS) на телефоне выключена.
+Turn on location	Включить геолокацию
+Explore	Обзор
+Nearby mosques	Мечети рядом
+Mosques closest to you, with directions	Ближайшие мечети и маршруты к ним
+Hijri calendar	Календарь хиджры
+Hijri months and upcoming religious days	Месяцы хиджры и ближайшие религиозные даты
+Qur'an radio	Радио Корана
+Live stations with Qur'an recitation and Islamic programmes	Прямой эфир: чтение Корана и исламские передачи
+Audio translation	Аудиоперевод
+Ibrahim Walk · Saheeh International, surah by surah	Ibrahim Walk · Saheeh International, по сурам
+Tasbih counter with targets and vibration	Счётчик тасбиха с целями и вибрацией
+Iftar and suhoor countdown, timetable, fasting tracker	Отсчёт до ифтара и сухура, расписание, учёт поста
+All times for the coming days, shareable	Время намазов на ближайшие дни, можно поделиться
+Back	Назад
+Mosque / Prayer room	Мечеть / Молельная комната
+Could not reach the server	Нет связи с сервером
+geo:0,0?q=mosque	geo:0,0?q=мечеть
+Tap to open directions in Google Maps	Нажмите, чтобы открыть маршрут в Google Картах
+Find mosques near me	Найти мечети рядом со мной
+Search again	Искать снова
+Show mosques in Google Maps	Показать мечети в Google Картах
+The mosque list could not be loaded right now. Try again or show mosques in Google Maps.	Сейчас не удалось загрузить список мечетей. Попробуйте снова или откройте мечети в Google Картах.
+Finding your location…	Определение местоположения…
+Searching for mosques…	Поиск мечетей…
+No mosque found within 10 km.	В радиусе 10 км мечетей не найдено.
+Directions	Маршрут
+Data: OpenStreetMap contributors	Данные: участники OpenStreetMap
+Could not save	Не удалось сохранить
+Connecting…	Подключение…
+Playing	Воспроизведение
+Paused	На паузе
+Could not open the stream. Try again later.	Не удалось открыть трансляцию. Попробуйте позже.
+Back 30 seconds	Назад на 30 секунд
+Resume	Продолжить
+Pause	Пауза
+Forward 30 seconds	Вперёд на 30 секунд
+Close	Закрыть
+Stop	Стоп
+Play	Воспроизвести
+Live stream · internet required	Прямой эфир · нужен интернет
+Streams come from the stations' own servers; stream addresses may change over time.	Трансляции идут с серверов самих станций; их адреса могут со временем меняться.
+Ibrahim Walk · Saheeh International	Ibrahim Walk · Saheeh International
+Downloading all… {0} / 114	Загрузка всех… {0} / 114
+Downloaded: {0} / 114 surahs	Загружено сур: {0} / 114
+Download all ({0} MB)	Загрузить все ({0} МБ)
+{0} h {1} min	{0} ч {1} мин
+{0} min {1} s	{0} мин {1} с
+{0} s	{0} с
+ · downloaded	 · загружено
+Delete download	Удалить загрузку
+Download	Загрузить
+Read by Ibrahim Walk (Saheeh International translation, English only). Each surah is a separate recording and playback stops when it ends. Tap to stream; download to listen offline.	Читает Ibrahim Walk (перевод смыслов Saheeh International, только на английском). Каждая сура — отдельная запись, воспроизведение останавливается по её окончании. Нажмите, чтобы слушать онлайн; загрузите, чтобы слушать без интернета.
+Islamic New Year (1 Muharram)	Исламский Новый год (1 мухаррама)
+Day of Ashura	День Ашура
+Mawlid (Prophet's birthday)	Маулид (день рождения Пророка)
+Laylat al-Raghaib	Ночь Рагаиб
+Isra and Mi'raj	Исра и Мирадж
+Mid-Sha'ban (Nisfu Sha'ban)	Середина шаабана (Нисфу Шаабан)
+Start of Ramadan	Начало Рамадана
+Laylat al-Qadr	Ляйлят аль-Кадр
+Eid al-Fitr	Ураза-байрам
+Day of Arafah	День Арафа
+Eid al-Adha	Курбан-байрам
+Today: {0} {1} {2}	Сегодня: {0} {1} {2}
+Back to today	К сегодняшнему дню
+UPCOMING RELIGIOUS DAYS	БЛИЖАЙШИЕ РЕЛИГИОЗНЫЕ ДАТЫ
+ (evening)	 (вечер)
+Today	Сегодня
+{0} days	{0} дн.
+Dates are calculated astronomically and aligned with today's official hijri date; they may differ by one day from the announced official calendar.	Даты рассчитаны астрономически и согласованы с сегодняшней официальной датой по хиджре; они могут отличаться на один день от объявленного официального календаря.
+Select country	Выберите страну
+Search	Поиск
+Country	Страна
+JAKIM times	Время по JAKIM
+Diyanet times; cities are loaded from the internet	Время по Diyanet; города загружаются из интернета
+Language	Язык
+Choose your country and language. You can change them later in Settings.	Выберите страну и язык. Их можно изменить позже в настройках.
+Continue	Продолжить
+Written translation	Текстовый перевод
+Reciter	Чтец
+Times	Время
+Qibla	Кибла
+Qur'an	Коран
+Settings	Настройки
+Change location	Изменить место
+Loading prayer times…	Загрузка времени намазов…
+Prayer times could not be loaded. Check your internet connection and try again.	Не удалось загрузить время намазов. Проверьте подключение к интернету и попробуйте снова.
+Try again	Повторить
+Current	Текущий
+Next	Следующий
+{0} reminder on	{0}: напоминание включено
+{0} reminder off	{0}: напоминание выключено
+Offline: showing saved times.	Нет сети: показано сохранённое расписание.
+Select state	Выберите штат
+Select province	Выберите провинцию
+Select city / state	Выберите город / штат
+Select zone	Выберите зону
+Select district	Выберите район
+Select city	Выберите город
+Prayer times are shown for the location you choose	Время намазов показывается для выбранного вами места
+The list could not be loaded. Check your internet connection.	Не удалось загрузить список. Проверьте подключение к интернету.
+Listen to page	Слушать страницу
+Khatm and bookmarks	Хатм и закладки
+Turkish	Турецкий
+Madinah	Медина
+Translation	Перевод
+Arabic	Арабский
+ · Juz {0} · Page {1}	 · Джуз {0} · Стр. {1}
+Go to surah / page	Перейти к суре / странице
+Juz {0} · Page {1}	Джуз {0} · Стр. {1}
+Could not play audio; check your internet connection.	Не удалось воспроизвести аудио; проверьте подключение к интернету.
+Go to	Переход
+Page (1–604) · now {0}	Страница (1–604) · сейчас {0}
+Go	Перейти
+JUZ	ДЖУЗ
+SURAH	СУРА
+p. {0}	стр. {0}
+Open in Arabic	Открыть на арабском
+Khatm completed	Хатм завершён
+Khatm: page {0} / {1} · {2}%	Хатм: стр. {0} / {1} · {2}%
+Read today: {0} pages · Khatms completed: {1}	Прочитано сегодня: {0} стр. · Завершено хатмов: {1}
+The khatm advances as you turn pages in order.	Хатм продвигается, когда вы листаете страницы по порядку.
+Go to khatm page	К странице хатма
+Set khatm here	Установить хатм здесь
+Start a new khatm	Начать новый хатм
+Restart khatm	Начать хатм заново
+★ Remove bookmark from this page	★ Убрать закладку с этой страницы
+☆ Bookmark this page	☆ Добавить страницу в закладки
+No bookmarks yet.	Закладок пока нет.
+Page {0}	Страница {0}
+ · Juz {0}	 · Джуз {0}
+WORD BY WORD	ПОСЛОВНО
+Word meanings need an internet connection.	Для значений слов нужен интернет.
+To see the translation of this verse, download it in the Translation section.	Чтобы увидеть перевод этого аята, загрузите его в разделе «Перевод».
+▶ Listen from here	▶ Слушать отсюда
+Radio and audio translation	Радио и аудиоперевод
+Back 30 s	Назад на 30 с
+Forward 30 s	Вперёд на 30 с
+Incomplete data	Неполные данные
+Download failed	Не удалось загрузить
+Based on your GPS location	По вашему местоположению GPS
+Based on the centre of {0}	По центру: {0}
+This device has no compass sensor	В этом устройстве нет датчика компаса
+Waiting for compass…	Ожидание компаса…
+You are facing the qibla	Вы стоите лицом к кибле
+Turn the phone {0}	Поверните телефон {0}
+Qibla bearing: {0}° (clockwise from north)	Азимут киблы: {0}° (по часовой стрелке от севера)
+Find the exact qibla for where I am	Определить точную киблу для моего места
+Refresh location	Обновить местоположение
+Location: %.4f, %.4f · ±%d m	Местоположение: %.4f, %.4f · ±%d м
+Back to the centre of {0}	Вернуться к центру: {0}
+Compass accuracy is low. Calibrate by moving the phone in a figure 8; keep it away from metal objects and magnetic cases.	Низкая точность компаса. Откалибруйте его, двигая телефон «восьмёркой»; держите его подальше от металлических предметов и магнитных чехлов.
+Hold the phone flat. When the black Kaaba mark lines up with the arrow at the top, you are facing the qibla. If you are somewhere else, use the button above to get the exact bearing from your GPS location.	Держите телефон горизонтально. Когда чёрный значок Каабы совпадёт со стрелкой вверху, вы стоите лицом к кибле. Если вы в другом месте, нажмите кнопку выше, чтобы получить точное направление по GPS.
+The Holy Qur'an	Священный Коран
+Translation not downloaded yet	Перевод ещё не загружен
+The {0} translation is downloaded once; after that you can read and search it offline.	Перевод смыслов ({0}) загружается один раз; после этого его можно читать и искать в нём без интернета.
+Downloading…	Загрузка…
+Download failed. Check your internet connection.	Не удалось загрузить. Проверьте подключение к интернету.
+Download translation	Загрузить перевод
+Search the translation (e.g. patience)	Поиск по переводу (напр., терпение)
+Clear	Очистить
+No results	Ничего не найдено
+Found in more than 500 verses; showing the first 500	Найдено более чем в 500 аятах; показаны первые 500
+Found in {0} verses	Найдено аятов: {0}
+Continue where you left off	Продолжить с места остановки
+ · verse {0}	 · аят {0}
+{0} verses	Аятов: {0}
+Surah {0} · {1} verses	Сура {0} · аятов: {1}
+Location	Местоположение
+Official JAKIM (Malaysia) prayer times	Официальное время намазов JAKIM (Малайзия)
+Diyanet prayer times	Время намазов Diyanet
+Change	Изменить
+Adhan when the time begins	Азан при наступлении времени
+Plays the adhan with the notification for the prayers enabled above (except sunrise). Silent when the phone is muted.	Воспроизводит азан вместе с уведомлением для включённых выше намазов (кроме восхода). Без звука, если телефон в беззвучном режиме.
+When should we notify you?	Когда уведомлять?
+On time	Вовремя
+{0} min before	За {0} мин
+Notifications are turned off. Allow them so reminders can appear.	Уведомления отключены. Разрешите их, чтобы получать напоминания.
+Allow	Разрешить
+Reminders may be a few minutes late. Turn on the "Alarms & reminders" permission for exact timing.	Напоминания могут опаздывать на несколько минут. Для точного времени включите разрешение «Будильники и напоминания».
+Open setting	Открыть настройку
+Home screen widget	Виджет главного экрана
+See the next prayer and the time left on your home screen, without opening the app.	Следующий намаз и оставшееся время — на главном экране, без открытия приложения.
+Add to home screen	Добавить на главный экран
+To add it, long-press an empty area of the home screen and choose Namaz Vaktim under "Widgets".	Чтобы добавить, нажмите и удерживайте пустое место на главном экране и выберите Namaz Vaktim в разделе «Виджеты».
+Theme	Тема
+Selected	Выбрано
+Lock screen	Экран блокировки
+Countdown on the lock screen	Отсчёт на экране блокировки
+The time left until the next prayer is shown as an ongoing notification on the lock screen and in the notification shade.	Время до следующего намаза показывается постоянным уведомлением на экране блокировки и в шторке уведомлений.
+Verse audio	Аудио аятов
+About	О приложении
+Created by Ali ÇOLAKEL	Автор: Ali ÇOLAKEL
+Prayer times: Diyanet (all countries, via ezanvakti.emushaf.net); JAKIM e-Solat for Malaysia. Data is stored on the device.\n\nTranslations: Diyanet Vakfı, Saheeh International, Abdullah Basmeih (downloaded from the open quran-api repository).\n\nVerse audio: everyayah.com. Word meanings: quran.com, quranwbw.com. Place coordinates: Open-Meteo. Nearby mosques: OpenStreetMap data.	Время намазов: Diyanet (все страны, через ezanvakti.emushaf.net); для Малайзии — JAKIM e-Solat. Данные хранятся на устройстве.\n\nПереводы смыслов: Diyanet Vakfı, Saheeh International, Abdullah Basmeih (загружаются из открытого репозитория quran-api).\n\nАудио аятов: everyayah.com. Значения слов: quran.com. Координаты мест: Open-Meteo. Мечети рядом: данные OpenStreetMap.
+Plain Light	Простая светлая
+Airy, white and green	Воздушная, бело-зелёная
+Plain Dark	Простая тёмная
+Dark, for night use	Тёмная, для ночи
+Iznik Tile	Изникская плитка
+Turquoise with a geometric star pattern	Бирюза с геометрическим звёздным узором
+Calligraphic	Каллиграфическая
+Cream paper, ink and basmala	Кремовая бумага, чернила и басмала
+Ottoman	Османская
+Burgundy with a cintamani pattern	Бордо с узором чинтамани
+Arabian	Аравийская
+Midnight blue, emerald and arabesque	Полночный синий, изумруд и арабески
+Duas and Dhikr	Дуа и зикры
+Hisnul Muslim · morning–evening adhkar and daily duas	«Крепость мусульманина» · утренние и вечерние азкары, дуа на каждый день
+Hisnul Muslim · {0} chapters · {1} duas	«Крепость мусульманина» · глав: {0} · дуа: {1}
+Search chapters	Поиск по главам
+{0} duas	Дуа: {0}
+✓ Done	✓ Готово
+{0} / {1} · tap to count	{0} / {1} · нажмите для счёта
+PRONUNCIATION	ПРОИЗНОШЕНИЕ
+MEANING	СМЫСЛ
+Duas: Hisnul Muslim (Sa'id b. Ali al-Qahtani); meanings and transliterations were prepared for this app. Turkish-script Qur'an text: alperenugus/Kuran (CC BY 4.0).	Дуа: «Крепость мусульманина» (Саид ибн Али аль-Кахтани); переводы смыслов и транскрипция подготовлены для этого приложения. Текст Корана в турецком написании: alperenugus/Kuran (CC BY 4.0).
+On	Вкл.
+Off	Выкл.
+This app was made solely as sadaqah jariyah (ongoing charity)	Это приложение создано только как садака джария (непрерывная милостыня)
+Press and hold a row, then drag to reorder.	Нажмите и удерживайте строку, затем перетащите, чтобы изменить порядок.
+Time left until Ramadan	До Рамадана осталось
+Starts	Начало
+First day	Первый день
+Ramadan timetable · {0}	Расписание Рамадана · {0}
+Times marked ≈ are calculated from the sun's position (±1 min). They are replaced by the official times once those are published.	Время со знаком ≈ рассчитано по положению солнца (±1 мин). После публикации оно заменяется официальным.
+Khatm tracker	Учёт хатмов
+{0} khatms	Хатмов: {0}
+You can run several khatms at once. The khatm you open with "Read in mushaf" advances by itself as you turn pages; mark the others with the buttons.	Можно вести несколько хатмов одновременно. Хатм, открытый кнопкой «Читать в мусхафе», продвигается сам при перелистывании страниц; остальные отмечайте кнопками.
+Khatm {0}	Хатм {0}
+Advancing in mushaf	Идёт в мусхафе
+Completed ✓ · {0}	Завершён ✓ · {0}
+Page {0} / {1} · Juz {2} · {3}%	Стр. {0} / {1} · джуз {2} · {3}%
+Started: {0}	Начат: {0}
+Left: {0} pages	Осталось: {0} стр.
+At this pace, finishes: {0}	В таком темпе завершится: {0}
++1 page	+1 стр.
++1 juz	+1 джуз
+Set page	Указать стр.
+Read in mushaf	Читать в мусхафе
+Delete	Удалить
+Start again	Начать заново
++ Start a new khatm	+ Начать новый хатм
+New khatm	Новый хатм
+Name (e.g. Ramadan khatm)	Название (напр. хатм Рамадана)
+Start	Начать
+Cancel	Отмена
+Last page you read	Последняя прочитанная страница
+Page (0–{0})	Страница (0–{0})
+Save	Сохранить
+Delete this khatm?	Удалить этот хатм?
+This khatm's progress will be deleted and cannot be restored.	Прогресс этого хатма будет удалён без возможности восстановления.
+Track several khatms at the same time	Ведите несколько хатмов одновременно
+time left	осталось
+Time left	Осталось
+Widget and lock screen	Виджет: главный экран и экран блокировки
+Lock: on	Блокировка: вкл.
+Lock: off	Блокировка: выкл.
+HOME SCREEN	ГЛАВНЫЙ ЭКРАН
+LOCK SCREEN	ЭКРАН БЛОКИРОВКИ
+Widget background: {0}	Фон виджета: {0}
+✓ Target reached: {0}	✓ Цель достигнута: {0}

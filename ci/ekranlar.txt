@@ -1,0 +1,2 @@
+kurulum|6|KURULUM
+vakitler|12|-testSekme 0

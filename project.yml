@@ -1,0 +1,45 @@
+name: NamazVaktim
+options:
+  bundleIdPrefix: com.huzur
+  deploymentTarget:
+    iOS: "16.0"
+  createIntermediateGroups: true
+settings:
+  base:
+    MARKETING_VERSION: "1.5"
+    CURRENT_PROJECT_VERSION: "1"
+    SWIFT_VERSION: "5.0"
+    TARGETED_DEVICE_FAMILY: "1"
+targets:
+  NamazVaktim:
+    type: application
+    platform: iOS
+    sources:
+      - path: Kaynak
+      - path: Veri
+      - path: Varlik
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.huzur.namazvakitleri
+        PRODUCT_NAME: NamazVaktim
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        GENERATE_INFOPLIST_FILE: NO
+    info:
+      path: Destek/Info.plist
+      properties:
+        CFBundleDisplayName: Namaz Vaktim
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        UILaunchScreen: {}
+        UIAppFonts: [hafs.ttf, turk.ttf]
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
+        UIBackgroundModes: [audio]
+        ITSAppUsesNonExemptEncryption: false
+        NSLocationWhenInUseUsageDescription: Kıble yönünü bulunduğunuz yere göre hesaplamak için konumunuz kullanılır.
+schemes:
+  NamazVaktim:
+    build:
+      targets:
+        NamazVaktim: all
+    run:
+      config: Debug

@@ -1,0 +1,23 @@
+name: Derle
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: derle
+  cancel-in-progress: true
+jobs:
+  derle:
+    runs-on: macos-15
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - name: Derle ve dene
+        run: bash ci/calistir.sh
+      - name: Sonuclari yayimla
+        if: always()
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: bash ci/yayimla.sh

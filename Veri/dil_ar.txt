@@ -1,0 +1,319 @@
+Lock screen countdown	العد التنازلي على شاشة القفل
+Shows the time left until the next prayer in notifications and on the lock screen	يعرض الوقت المتبقي للصلاة القادمة في الإشعارات وعلى شاشة القفل
+Prayer reminders	تذكيرات الصلاة
+Notifies you when a prayer time begins, or shortly before	ينبّهك عند دخول وقت الصلاة أو قبله بقليل
+Prayer time with adhan	وقت الصلاة مع الأذان
+Plays the adhan when a prayer time begins	يشغّل الأذان عند دخول وقت الصلاة
+Prayer	الصلاة
+It is time for {0}	حان وقت {0}
+{0} minutes until {1}	بقي {0} دقيقة على {1}
+Tap to choose a location	اضغط لاختيار الموقع
+Tap to update	اضغط للتحديث
+Time until {0}	الوقت المتبقي على {0}
+Until {0}	حتى {0}
+Surah {0}	سورة {0}
+Dhikr counter	عدّاد الأذكار
+Tap the circle to count	اضغط على الدائرة للعدّ
+Total: {0} · Rounds: {1}	المجموع: {0} · الدورات: {1}
+Total: {0}	المجموع: {0}
+Target:	الهدف:
+Free	حر
+Reset	تصفير
+Ramadan	رمضان
+Day {0} of Ramadan	اليوم {0} من رمضان
+{0} days to Ramadan · {1}	بقي {0} يومًا على رمضان · {1}
+Time left for suhoor	الوقت المتبقي للسحور
+Time until iftar	الوقت المتبقي للإفطار
+Time until tomorrow's imsak	الوقت المتبقي لإمساك الغد
+Imsak 	الإمساك 
+Iftar 	الإفطار 
+Fasting tracker · Ramadan {0}	متابعة الصيام · رمضان {0}
+Fasted: {0} / {1} days	أيام الصيام: {0} / {1}
+Tap the days you fasted.	اضغط على الأيام التي صمتها.
+Ramadan timetable	إمساكية رمضان
+Imsak and iftar · coming days	الإمساك والإفطار · الأيام القادمة
+The Ramadan timetable appears here as Ramadan approaches.	تظهر إمساكية رمضان هنا مع اقتراب رمضان.
+Date	التاريخ
+Monthly timetable	الجدول الشهري
+ · {0} days	 · {0} يومًا
+Share	مشاركة
+No saved times. Open the Times screen and try again.	لا توجد مواقيت محفوظة. افتح شاشة المواقيت وحاول مجددًا.
+A new version is available	يتوفر إصدار جديد
+Version {0} · you have {1}	الإصدار {0} · لديك {1}
+Downloading… {0}%	جارٍ التنزيل… {0}%
+Download failed. Check your internet connection and try again.	فشل التنزيل. تحقق من اتصالك بالإنترنت وحاول مجددًا.
+When the download finishes, Android asks you to confirm the installation; your settings and downloads are kept.	عند اكتمال التنزيل سيطلب Android تأكيد التثبيت، وتبقى إعداداتك وتنزيلاتك محفوظة.
+Later	لاحقًا
+Update	تحديث
+Version {0}	الإصدار {0}
+Checking…	جارٍ التحقق…
+New version available: {0}	يتوفر إصدار جديد: {0}
+The app is up to date.	التطبيق محدَّث.
+Could not check. Check your internet connection.	تعذّر التحقق. تحقق من اتصالك بالإنترنت.
+The update address has not been set yet.	لم يُحدَّد عنوان التحديث بعد.
+New versions are checked automatically at start.	يتم التحقق من الإصدارات الجديدة تلقائيًا عند التشغيل.
+Check	تحقق
+Location not found. Try again outdoors.	تعذّر تحديد الموقع. حاول مجددًا في مكان مفتوح.
+Location permission was not granted.	لم يُمنح إذن الموقع.
+The phone's location (GPS) is turned off.	خدمة الموقع (GPS) في الهاتف متوقفة.
+Turn on location	تشغيل الموقع
+Explore	استكشاف
+Nearby mosques	المساجد القريبة
+Mosques closest to you, with directions	أقرب المساجد إليك مع الاتجاهات
+Hijri calendar	التقويم الهجري
+Hijri months and upcoming religious days	الأشهر الهجرية والمناسبات الدينية القادمة
+Qur'an radio	إذاعة القرآن
+Live stations with Qur'an recitation and Islamic programmes	محطات مباشرة لتلاوة القرآن والبرامج الإسلامية
+Audio translation	الترجمة الصوتية
+Ibrahim Walk · Saheeh International, surah by surah	Ibrahim Walk · Saheeh International، سورة سورة
+Tasbih counter with targets and vibration	مسبحة إلكترونية مع أهداف واهتزاز
+Iftar and suhoor countdown, timetable, fasting tracker	العد التنازلي للإفطار والسحور، الإمساكية، متابعة الصيام
+All times for the coming days, shareable	جميع مواقيت الأيام القادمة، قابلة للمشاركة
+Back	رجوع
+Mosque / Prayer room	مسجد / مصلى
+Could not reach the server	تعذّر الاتصال بالخادم
+geo:0,0?q=mosque	geo:0,0?q=مسجد
+Tap to open directions in Google Maps	اضغط لفتح الاتجاهات في خرائط Google
+Find mosques near me	ابحث عن المساجد القريبة مني
+Search again	بحث مجددًا
+Show mosques in Google Maps	عرض المساجد في خرائط Google
+The mosque list could not be loaded right now. Try again or show mosques in Google Maps.	تعذّر تحميل قائمة المساجد الآن. حاول مجددًا أو اعرض المساجد في خرائط Google.
+Finding your location…	جارٍ تحديد موقعك…
+Searching for mosques…	جارٍ البحث عن المساجد…
+No mosque found within 10 km.	لا يوجد مسجد ضمن 10 كم.
+Directions	الاتجاهات
+Data: OpenStreetMap contributors	البيانات: مساهمو OpenStreetMap
+Could not save	تعذّر الحفظ
+Connecting…	جارٍ الاتصال…
+Playing	قيد التشغيل
+Paused	متوقف مؤقتًا
+Could not open the stream. Try again later.	تعذّر فتح البث. حاول لاحقًا.
+Back 30 seconds	رجوع 30 ثانية
+Resume	متابعة
+Pause	إيقاف مؤقت
+Forward 30 seconds	تقديم 30 ثانية
+Close	إغلاق
+Stop	إيقاف
+Play	تشغيل
+Live stream · internet required	بث مباشر · يتطلب الإنترنت
+Streams come from the stations' own servers; stream addresses may change over time.	البث يأتي من خوادم المحطات نفسها، وقد تتغير عناوين البث مع الوقت.
+Ibrahim Walk · Saheeh International	Ibrahim Walk · Saheeh International
+Downloading all… {0} / 114	جارٍ تنزيل الكل… {0} / 114
+Downloaded: {0} / 114 surahs	تم تنزيل: {0} / 114 سورة
+Download all ({0} MB)	تنزيل الكل ({0} MB)
+{0} h {1} min	{0} س {1} د
+{0} min {1} s	{0} د {1} ث
+{0} s	{0} ث
+ · downloaded	 · تم التنزيل
+Delete download	حذف التنزيل
+Download	تنزيل
+Read by Ibrahim Walk (Saheeh International translation, English only). Each surah is a separate recording and playback stops when it ends. Tap to stream; download to listen offline.	بصوت Ibrahim Walk (ترجمة Saheeh International، بالإنجليزية فقط). كل سورة تسجيل مستقل ويتوقف التشغيل عند انتهائها. اضغط للاستماع عبر الإنترنت، أو نزّلها للاستماع دون اتصال.
+Islamic New Year (1 Muharram)	رأس السنة الهجرية (1 محرم)
+Day of Ashura	يوم عاشوراء
+Mawlid (Prophet's birthday)	المولد النبوي
+Laylat al-Raghaib	ليلة الرغائب
+Isra and Mi'raj	الإسراء والمعراج
+Mid-Sha'ban (Nisfu Sha'ban)	ليلة النصف من شعبان
+Start of Ramadan	بداية رمضان
+Laylat al-Qadr	ليلة القدر
+Eid al-Fitr	عيد الفطر
+Day of Arafah	يوم عرفة
+Eid al-Adha	عيد الأضحى
+Today: {0} {1} {2}	اليوم: {0} {1} {2}
+Back to today	العودة إلى اليوم
+UPCOMING RELIGIOUS DAYS	المناسبات الدينية القادمة
+ (evening)	 (مساءً)
+Today	اليوم
+{0} days	{0} يومًا
+Dates are calculated astronomically and aligned with today's official hijri date; they may differ by one day from the announced official calendar.	تُحسب التواريخ فلكيًا وتُضبط على التاريخ الهجري الرسمي لليوم، وقد تختلف يومًا واحدًا عن التقويم الرسمي المعلن.
+Select country	اختر الدولة
+Search	بحث
+Country	الدولة
+JAKIM times	مواقيت JAKIM
+Diyanet times; cities are loaded from the internet	مواقيت Diyanet، تُحمَّل المدن من الإنترنت
+Language	اللغة
+Choose your country and language. You can change them later in Settings.	اختر دولتك ولغتك. يمكنك تغييرهما لاحقًا من الإعدادات.
+Continue	متابعة
+Written translation	الترجمة المكتوبة
+Reciter	القارئ
+Times	المواقيت
+Qibla	القبلة
+Qur'an	القرآن
+Settings	الإعدادات
+Change location	تغيير الموقع
+Loading prayer times…	جارٍ تحميل مواقيت الصلاة…
+Prayer times could not be loaded. Check your internet connection and try again.	تعذّر تحميل مواقيت الصلاة. تحقق من اتصالك بالإنترنت وحاول مجددًا.
+Try again	حاول مجددًا
+Current	الحالية
+Next	القادمة
+{0} reminder on	تذكير {0} مفعّل
+{0} reminder off	تذكير {0} متوقف
+Offline: showing saved times.	دون اتصال: تُعرض المواقيت المحفوظة.
+Select state	اختر الولاية
+Select province	اختر المحافظة
+Select city / state	اختر المدينة / الولاية
+Select zone	اختر المنطقة
+Select district	اختر القضاء
+Select city	اختر المدينة
+Prayer times are shown for the location you choose	تُعرض مواقيت الصلاة للموقع الذي تختاره
+The list could not be loaded. Check your internet connection.	تعذّر تحميل القائمة. تحقق من اتصالك بالإنترنت.
+Listen to page	استماع إلى الصفحة
+Khatm and bookmarks	الختمة والعلامات
+Turkish	التركية
+Madinah	المدينة
+Translation	الترجمة
+Arabic	العربية
+ · Juz {0} · Page {1}	 · الجزء {0} · الصفحة {1}
+Go to surah / page	الانتقال إلى سورة / صفحة
+Juz {0} · Page {1}	الجزء {0} · الصفحة {1}
+Could not play audio; check your internet connection.	تعذّر تشغيل الصوت، تحقق من اتصالك بالإنترنت.
+Go to	انتقال إلى
+Page (1–604) · now {0}	الصفحة (1–604) · الحالية {0}
+Go	انتقال
+JUZ	جزء
+SURAH	سورة
+p. {0}	ص {0}
+Open in Arabic	فتح بالعربية
+Khatm completed	اكتملت الختمة
+Khatm: page {0} / {1} · {2}%	الختمة: الصفحة {0} / {1} · {2}%
+Read today: {0} pages · Khatms completed: {1}	قراءة اليوم: {0} صفحة · الختمات المكتملة: {1}
+The khatm advances as you turn pages in order.	تتقدم الختمة كلما قلّبت الصفحات بالترتيب.
+Go to khatm page	الانتقال إلى صفحة الختمة
+Set khatm here	تعيين الختمة هنا
+Start a new khatm	بدء ختمة جديدة
+Restart khatm	إعادة بدء الختمة
+★ Remove bookmark from this page	★ إزالة العلامة من هذه الصفحة
+☆ Bookmark this page	☆ وضع علامة على هذه الصفحة
+No bookmarks yet.	لا توجد علامات بعد.
+Page {0}	الصفحة {0}
+ · Juz {0}	 · الجزء {0}
+WORD BY WORD	كلمة بكلمة
+Word meanings need an internet connection.	معاني الكلمات تتطلب اتصالًا بالإنترنت.
+To see the translation of this verse, download it in the Translation section.	لعرض ترجمة هذه الآية، نزّلها من قسم الترجمة.
+▶ Listen from here	▶ استمع من هنا
+Radio and audio translation	الإذاعة والترجمة الصوتية
+Back 30 s	رجوع 30 ث
+Forward 30 s	تقديم 30 ث
+Incomplete data	بيانات ناقصة
+Download failed	فشل التنزيل
+Based on your GPS location	حسب موقعك عبر GPS
+Based on the centre of {0}	حسب مركز {0}
+This device has no compass sensor	لا يوجد مستشعر بوصلة في هذا الجهاز
+Waiting for compass…	بانتظار البوصلة…
+You are facing the qibla	أنت متجه نحو القبلة
+Turn the phone {0}	أدر الهاتف {0}
+Qibla bearing: {0}° (clockwise from north)	اتجاه القبلة: {0}° (مع عقارب الساعة من الشمال)
+Find the exact qibla for where I am	حدّد القبلة بدقة من مكاني
+Refresh location	تحديث الموقع
+Location: %.4f, %.4f · ±%d m	الموقع: %.4f, %.4f · ±%d م
+Back to the centre of {0}	العودة إلى مركز {0}
+Compass accuracy is low. Calibrate by moving the phone in a figure 8; keep it away from metal objects and magnetic cases.	دقة البوصلة منخفضة. عايرها بتحريك الهاتف على شكل الرقم 8، وأبعده عن الأجسام المعدنية والأغطية المغناطيسية.
+Hold the phone flat. When the black Kaaba mark lines up with the arrow at the top, you are facing the qibla. If you are somewhere else, use the button above to get the exact bearing from your GPS location.	أمسك الهاتف بشكل أفقي. عندما تحاذي علامة الكعبة السوداء السهم في الأعلى فأنت متجه نحو القبلة. إن كنت في مكان آخر، استخدم الزر أعلاه للحصول على الاتجاه الدقيق من موقعك عبر GPS.
+The Holy Qur'an	القرآن الكريم
+Translation not downloaded yet	لم تُنزَّل الترجمة بعد
+The {0} translation is downloaded once; after that you can read and search it offline.	تُنزَّل ترجمة {0} مرة واحدة، ثم يمكنك قراءتها والبحث فيها دون اتصال.
+Downloading…	جارٍ التنزيل…
+Download failed. Check your internet connection.	فشل التنزيل. تحقق من اتصالك بالإنترنت.
+Download translation	تنزيل الترجمة
+Search the translation (e.g. patience)	ابحث في الترجمة (مثل: الصبر)
+Clear	مسح
+No results	لا توجد نتائج
+Found in more than 500 verses; showing the first 500	وُجد في أكثر من 500 آية، تُعرض أول 500
+Found in {0} verses	وُجد في {0} آية
+Continue where you left off	تابع من حيث توقفت
+ · verse {0}	 · الآية {0}
+{0} verses	{0} آية
+Surah {0} · {1} verses	سورة {0} · {1} آية
+Location	الموقع
+Official JAKIM (Malaysia) prayer times	مواقيت الصلاة الرسمية من JAKIM (ماليزيا)
+Diyanet prayer times	مواقيت الصلاة من Diyanet
+Change	تغيير
+Adhan when the time begins	الأذان عند دخول الوقت
+Plays the adhan with the notification for the prayers enabled above (except sunrise). Silent when the phone is muted.	يشغّل الأذان مع الإشعار للصلوات المفعّلة أعلاه (عدا الشروق). صامت عند كتم صوت الهاتف.
+When should we notify you?	متى ننبّهك؟
+On time	في الوقت
+{0} min before	قبل {0} د
+Notifications are turned off. Allow them so reminders can appear.	الإشعارات متوقفة. اسمح بها لتظهر التذكيرات.
+Allow	سماح
+Reminders may be a few minutes late. Turn on the "Alarms & reminders" permission for exact timing.	قد تتأخر التذكيرات بضع دقائق. فعّل إذن "المنبّهات والتذكيرات" للتوقيت الدقيق.
+Open setting	فتح الإعداد
+Home screen widget	أداة الشاشة الرئيسية
+See the next prayer and the time left on your home screen, without opening the app.	شاهد الصلاة القادمة والوقت المتبقي على شاشتك الرئيسية دون فتح التطبيق.
+Add to home screen	إضافة إلى الشاشة الرئيسية
+To add it, long-press an empty area of the home screen and choose Namaz Vaktim under "Widgets".	لإضافتها، اضغط مطولًا على مساحة فارغة في الشاشة الرئيسية واختر Namaz Vaktim ضمن "الأدوات".
+Theme	المظهر
+Selected	محدد
+Lock screen	شاشة القفل
+Countdown on the lock screen	العد التنازلي على شاشة القفل
+The time left until the next prayer is shown as an ongoing notification on the lock screen and in the notification shade.	يظهر الوقت المتبقي للصلاة القادمة كإشعار دائم على شاشة القفل وفي لوحة الإشعارات.
+Verse audio	صوت الآيات
+About	حول التطبيق
+Created by Ali ÇOLAKEL	إعداد Ali ÇOLAKEL
+Prayer times: Diyanet (all countries, via ezanvakti.emushaf.net); JAKIM e-Solat for Malaysia. Data is stored on the device.\n\nTranslations: Diyanet Vakfı, Saheeh International, Abdullah Basmeih (downloaded from the open quran-api repository).\n\nVerse audio: everyayah.com. Word meanings: quran.com, quranwbw.com. Place coordinates: Open-Meteo. Nearby mosques: OpenStreetMap data.	مواقيت الصلاة: Diyanet (جميع الدول، عبر ezanvakti.emushaf.net)، و JAKIM e-Solat لماليزيا. تُحفظ البيانات على الجهاز.\n\nالترجمات: Diyanet Vakfı و Saheeh International و Abdullah Basmeih (منزّلة من مستودع quran-api المفتوح).\n\nصوت الآيات: everyayah.com. معاني الكلمات: quran.com. إحداثيات الأماكن: Open-Meteo. المساجد القريبة: بيانات OpenStreetMap.
+Plain Light	فاتح بسيط
+Airy, white and green	مشرق، أبيض وأخضر
+Plain Dark	داكن بسيط
+Dark, for night use	داكن، للاستخدام الليلي
+Iznik Tile	خزف إزنيق
+Turquoise with a geometric star pattern	فيروزي بنقش نجمي هندسي
+Calligraphic	الخط العربي
+Cream paper, ink and basmala	ورق كريمي وحبر وبسملة
+Ottoman	عثماني
+Burgundy with a cintamani pattern	عنابي بنقش جنتماني
+Arabian	عربي
+Midnight blue, emerald and arabesque	أزرق ليلي وزمرّدي وأرابيسك
+Duas and Dhikr	الأدعية والأذكار
+Hisnul Muslim · morning–evening adhkar and daily duas	حصن المسلم · أذكار الصباح والمساء وأدعية اليوم
+Hisnul Muslim · {0} chapters · {1} duas	حصن المسلم · {0} بابًا · {1} دعاء
+Search chapters	ابحث في الأبواب
+{0} duas	عدد الأدعية: {0}
+✓ Done	✓ تمّ
+{0} / {1} · tap to count	{0} / {1} · اضغط للعدّ
+PRONUNCIATION	النطق
+MEANING	المعنى
+Duas: Hisnul Muslim (Sa'id b. Ali al-Qahtani); meanings and transliterations were prepared for this app. Turkish-script Qur'an text: alperenugus/Kuran (CC BY 4.0).	الأدعية: حصن المسلم (سعيد بن علي القحطاني)، وقد أُعدّت المعاني والنطق لهذا التطبيق. نص المصحف بالرسم التركي: alperenugus/Kuran (CC BY 4.0).
+On	تشغيل
+Off	إيقاف
+This app was made solely as sadaqah jariyah (ongoing charity)	أُعدّ هذا التطبيق صدقةً جاريةً فقط
+Press and hold a row, then drag to reorder.	اضغط مطولًا على صف ثم اسحبه لإعادة الترتيب.
+Time left until Ramadan	الوقت المتبقي حتى رمضان
+Starts	البداية
+First day	اليوم الأول
+Ramadan timetable · {0}	إمساكية رمضان · {0}
+Times marked ≈ are calculated from the sun's position (±1 min). They are replaced by the official times once those are published.	الأوقات المعلَّمة بـ ≈ محسوبة من موضع الشمس (±1 دقيقة)، وتُستبدل بالأوقات الرسمية عند نشرها.
+Khatm tracker	متابعة الختمة
+{0} khatms	{0} ختمات
+You can run several khatms at once. The khatm you open with "Read in mushaf" advances by itself as you turn pages; mark the others with the buttons.	يمكنك متابعة عدة ختمات في الوقت نفسه. الختمة التي تفتحها بزر «اقرأ في المصحف» تتقدم تلقائيًا كلما قلّبت الصفحات؛ أما الأخرى فسجّلها بالأزرار.
+Khatm {0}	ختمة {0}
+Advancing in mushaf	تتقدم في المصحف
+Completed ✓ · {0}	اكتملت ✓ · {0}
+Page {0} / {1} · Juz {2} · {3}%	الصفحة {0} / {1} · الجزء {2} · {3}%
+Started: {0}	البداية: {0}
+Left: {0} pages	المتبقي: {0} صفحة
+At this pace, finishes: {0}	بهذا المعدل تنتهي في: {0}
++1 page	+1 صفحة
++1 juz	+1 جزء
+Set page	أدخل الصفحة
+Read in mushaf	اقرأ في المصحف
+Delete	حذف
+Start again	ابدأ من جديد
++ Start a new khatm	+ ابدأ ختمة جديدة
+New khatm	ختمة جديدة
+Name (e.g. Ramadan khatm)	الاسم (مثل: ختمة رمضان)
+Start	ابدأ
+Cancel	إلغاء
+Last page you read	آخر صفحة قرأتها
+Page (0–{0})	الصفحة (0–{0})
+Save	حفظ
+Delete this khatm?	هل تريد حذف هذه الختمة؟
+This khatm's progress will be deleted and cannot be restored.	سيُحذف تقدّم هذه الختمة ولا يمكن استرجاعه.
+Track several khatms at the same time	تابع عدة ختمات في الوقت نفسه
+time left	الوقت المتبقي
+Time left	الوقت المتبقي
+Widget and lock screen	الودجت: الشاشة الرئيسية وشاشة القفل
+Lock: on	القفل: مفعّل
+Lock: off	القفل: معطّل
+HOME SCREEN	الشاشة الرئيسية
+LOCK SCREEN	شاشة القفل
+Widget background: {0}	خلفية الودجت: {0}
+✓ Target reached: {0}	✓ اكتمل الهدف: {0}

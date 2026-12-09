@@ -1,0 +1,319 @@
+Lock screen countdown	Countdown auf dem Sperrbildschirm
+Shows the time left until the next prayer in notifications and on the lock screen	Zeigt die verbleibende Zeit bis zum nächsten Gebet in den Benachrichtigungen und auf dem Sperrbildschirm
+Prayer reminders	Gebetserinnerungen
+Notifies you when a prayer time begins, or shortly before	Benachrichtigung bei Beginn einer Gebetszeit oder kurz davor
+Prayer time with adhan	Gebetszeit mit Adhan
+Plays the adhan when a prayer time begins	Spielt den Adhan bei Beginn einer Gebetszeit
+Prayer	Gebet
+It is time for {0}	Es ist Zeit für {0}
+{0} minutes until {1}	Noch {0} Minuten bis {1}
+Tap to choose a location	Tippen, um einen Ort zu wählen
+Tap to update	Zum Aktualisieren tippen
+Time until {0}	Zeit bis {0}
+Until {0}	Bis {0}
+Surah {0}	Sure {0}
+Dhikr counter	Dhikr-Zähler
+Tap the circle to count	Zum Zählen auf den Kreis tippen
+Total: {0} · Rounds: {1}	Gesamt: {0} · Runden: {1}
+Total: {0}	Gesamt: {0}
+Target:	Ziel:
+Free	Frei
+Reset	Zurücksetzen
+Ramadan	Ramadan
+Day {0} of Ramadan	{0}. Tag des Ramadan
+{0} days to Ramadan · {1}	{0} Tage bis Ramadan · {1}
+Time left for suhoor	Verbleibende Zeit für Sahur
+Time until iftar	Zeit bis Iftar
+Time until tomorrow's imsak	Zeit bis zum morgigen Imsak
+Imsak 	Imsak 
+Iftar 	Iftar 
+Fasting tracker · Ramadan {0}	Fastentracker · Ramadan {0}
+Fasted: {0} / {1} days	Gefastet: {0} / {1} Tage
+Tap the days you fasted.	Gefastete Tage antippen.
+Ramadan timetable	Ramadan-Kalender
+Imsak and iftar · coming days	Imsak und Iftar · kommende Tage
+The Ramadan timetable appears here as Ramadan approaches.	Der Ramadan-Kalender erscheint hier, sobald der Ramadan näher rückt.
+Date	Datum
+Monthly timetable	Monatsübersicht
+ · {0} days	 · {0} Tage
+Share	Teilen
+No saved times. Open the Times screen and try again.	Keine gespeicherten Zeiten. Den Bildschirm „Zeiten“ öffnen und erneut versuchen.
+A new version is available	Neue Version verfügbar
+Version {0} · you have {1}	Version {0} · installiert: {1}
+Downloading… {0}%	Wird heruntergeladen… {0}%
+Download failed. Check your internet connection and try again.	Download fehlgeschlagen. Internetverbindung prüfen und erneut versuchen.
+When the download finishes, Android asks you to confirm the installation; your settings and downloads are kept.	Nach dem Download fragt Android nach der Bestätigung der Installation; Einstellungen und Downloads bleiben erhalten.
+Later	Später
+Update	Aktualisieren
+Version {0}	Version {0}
+Checking…	Wird geprüft…
+New version available: {0}	Neue Version verfügbar: {0}
+The app is up to date.	Die App ist aktuell.
+Could not check. Check your internet connection.	Prüfung fehlgeschlagen. Internetverbindung prüfen.
+The update address has not been set yet.	Die Update-Adresse wurde noch nicht festgelegt.
+New versions are checked automatically at start.	Beim Start wird automatisch nach neuen Versionen gesucht.
+Check	Prüfen
+Location not found. Try again outdoors.	Standort nicht gefunden. Im Freien erneut versuchen.
+Location permission was not granted.	Standortberechtigung wurde nicht erteilt.
+The phone's location (GPS) is turned off.	Der Standort (GPS) des Handys ist ausgeschaltet.
+Turn on location	Standort einschalten
+Explore	Entdecken
+Nearby mosques	Moscheen in der Nähe
+Mosques closest to you, with directions	Die nächstgelegenen Moscheen, mit Wegbeschreibung
+Hijri calendar	Hidschri-Kalender
+Hijri months and upcoming religious days	Hidschri-Monate und kommende religiöse Tage
+Qur'an radio	Koran-Radio
+Live stations with Qur'an recitation and Islamic programmes	Live-Sender mit Koranrezitation und islamischen Sendungen
+Audio translation	Hörübersetzung
+Ibrahim Walk · Saheeh International, surah by surah	Ibrahim Walk · Saheeh International, Sure für Sure
+Tasbih counter with targets and vibration	Tasbih-Zähler mit Zielen und Vibration
+Iftar and suhoor countdown, timetable, fasting tracker	Iftar- und Sahur-Countdown, Kalender, Fastentracker
+All times for the coming days, shareable	Alle Zeiten der kommenden Tage, teilbar
+Back	Zurück
+Mosque / Prayer room	Moschee / Gebetsraum
+Could not reach the server	Server nicht erreichbar
+geo:0,0?q=mosque	geo:0,0?q=Moschee
+Tap to open directions in Google Maps	Tippen, um die Route in Google Maps zu öffnen
+Find mosques near me	Moscheen in meiner Nähe finden
+Search again	Erneut suchen
+Show mosques in Google Maps	Moscheen in Google Maps anzeigen
+The mosque list could not be loaded right now. Try again or show mosques in Google Maps.	Die Moscheeliste konnte gerade nicht geladen werden. Erneut versuchen oder Moscheen in Google Maps anzeigen.
+Finding your location…	Standort wird ermittelt…
+Searching for mosques…	Moscheen werden gesucht…
+No mosque found within 10 km.	Keine Moschee im Umkreis von 10 km gefunden.
+Directions	Route
+Data: OpenStreetMap contributors	Daten: OpenStreetMap-Mitwirkende
+Could not save	Speichern fehlgeschlagen
+Connecting…	Verbindung wird hergestellt…
+Playing	Wiedergabe läuft
+Paused	Pausiert
+Could not open the stream. Try again later.	Stream konnte nicht geöffnet werden. Später erneut versuchen.
+Back 30 seconds	30 Sekunden zurück
+Resume	Fortsetzen
+Pause	Pause
+Forward 30 seconds	30 Sekunden vor
+Close	Schließen
+Stop	Stopp
+Play	Abspielen
+Live stream · internet required	Livestream · Internet erforderlich
+Streams come from the stations' own servers; stream addresses may change over time.	Die Streams kommen von den Servern der Sender; Stream-Adressen können sich mit der Zeit ändern.
+Ibrahim Walk · Saheeh International	Ibrahim Walk · Saheeh International
+Downloading all… {0} / 114	Alle werden geladen… {0} / 114
+Downloaded: {0} / 114 surahs	Heruntergeladen: {0} / 114 Suren
+Download all ({0} MB)	Alle herunterladen ({0} MB)
+{0} h {1} min	{0} Std. {1} Min.
+{0} min {1} s	{0} Min. {1} Sek.
+{0} s	{0} Sek.
+ · downloaded	 · heruntergeladen
+Delete download	Download löschen
+Download	Herunterladen
+Read by Ibrahim Walk (Saheeh International translation, English only). Each surah is a separate recording and playback stops when it ends. Tap to stream; download to listen offline.	Gelesen von Ibrahim Walk (Übersetzung von Saheeh International, nur Englisch). Jede Sure ist eine eigene Aufnahme; die Wiedergabe endet mit der Sure. Zum Streamen antippen; zum Offline-Hören herunterladen.
+Islamic New Year (1 Muharram)	Islamisches Neujahr (1. Muharram)
+Day of Ashura	Aschura-Tag
+Mawlid (Prophet's birthday)	Mawlid (Geburtstag des Propheten)
+Laylat al-Raghaib	Lailat ar-Raghaib
+Isra and Mi'raj	Isra und Miradsch
+Mid-Sha'ban (Nisfu Sha'ban)	Mitte Schaban (Nisf Schaban)
+Start of Ramadan	Beginn des Ramadan
+Laylat al-Qadr	Lailat al-Qadr
+Eid al-Fitr	Ramadanfest (Eid al-Fitr)
+Day of Arafah	Tag von Arafat
+Eid al-Adha	Opferfest (Eid al-Adha)
+Today: {0} {1} {2}	Heute: {0} {1} {2}
+Back to today	Zurück zu heute
+UPCOMING RELIGIOUS DAYS	KOMMENDE RELIGIÖSE TAGE
+ (evening)	 (Abend)
+Today	Heute
+{0} days	{0} Tage
+Dates are calculated astronomically and aligned with today's official hijri date; they may differ by one day from the announced official calendar.	Die Daten werden astronomisch berechnet und am heutigen offiziellen Hidschri-Datum ausgerichtet; sie können um einen Tag vom offiziell verkündeten Kalender abweichen.
+Select country	Land auswählen
+Search	Suchen
+Country	Land
+JAKIM times	JAKIM-Zeiten
+Diyanet times; cities are loaded from the internet	Diyanet-Zeiten; Städte werden aus dem Internet geladen
+Language	Sprache
+Choose your country and language. You can change them later in Settings.	Land und Sprache wählen. Beides lässt sich später in den Einstellungen ändern.
+Continue	Weiter
+Written translation	Schriftliche Übersetzung
+Reciter	Rezitator
+Times	Zeiten
+Qibla	Qibla
+Qur'an	Koran
+Settings	Optionen
+Change location	Ort ändern
+Loading prayer times…	Gebetszeiten werden geladen…
+Prayer times could not be loaded. Check your internet connection and try again.	Gebetszeiten konnten nicht geladen werden. Internetverbindung prüfen und erneut versuchen.
+Try again	Erneut versuchen
+Current	Aktuell
+Next	Nächstes
+{0} reminder on	Erinnerung für {0} an
+{0} reminder off	Erinnerung für {0} aus
+Offline: showing saved times.	Offline: Gespeicherte Zeiten werden angezeigt.
+Select state	Bundesstaat auswählen
+Select province	Provinz auswählen
+Select city / state	Stadt / Bundesstaat auswählen
+Select zone	Zone auswählen
+Select district	Bezirk auswählen
+Select city	Stadt auswählen
+Prayer times are shown for the location you choose	Die Gebetszeiten werden für den gewählten Ort angezeigt
+The list could not be loaded. Check your internet connection.	Die Liste konnte nicht geladen werden. Internetverbindung prüfen.
+Listen to page	Seite anhören
+Khatm and bookmarks	Khatm und Lesezeichen
+Turkish	Türkisch
+Madinah	Medina
+Translation	Übersetzung
+Arabic	Arabisch
+ · Juz {0} · Page {1}	 · Dschuz {0} · Seite {1}
+Go to surah / page	Zu Sure / Seite gehen
+Juz {0} · Page {1}	Dschuz {0} · Seite {1}
+Could not play audio; check your internet connection.	Audio konnte nicht abgespielt werden; Internetverbindung prüfen.
+Go to	Gehe zu
+Page (1–604) · now {0}	Seite (1–604) · aktuell {0}
+Go	Los
+JUZ	DSCHUZ
+SURAH	SURE
+p. {0}	S. {0}
+Open in Arabic	Auf Arabisch öffnen
+Khatm completed	Khatm abgeschlossen
+Khatm: page {0} / {1} · {2}%	Khatm: Seite {0} / {1} · {2}%
+Read today: {0} pages · Khatms completed: {1}	Heute gelesen: {0} Seiten · Abgeschlossene Khatms: {1}
+The khatm advances as you turn pages in order.	Der Khatm schreitet fort, wenn die Seiten der Reihe nach umgeblättert werden.
+Go to khatm page	Zur Khatm-Seite gehen
+Set khatm here	Khatm hier setzen
+Start a new khatm	Neuen Khatm beginnen
+Restart khatm	Khatm neu beginnen
+★ Remove bookmark from this page	★ Lesezeichen dieser Seite entfernen
+☆ Bookmark this page	☆ Lesezeichen für diese Seite setzen
+No bookmarks yet.	Noch keine Lesezeichen.
+Page {0}	Seite {0}
+ · Juz {0}	 · Dschuz {0}
+WORD BY WORD	WORT FÜR WORT
+Word meanings need an internet connection.	Wortbedeutungen benötigen eine Internetverbindung.
+To see the translation of this verse, download it in the Translation section.	Um die Übersetzung dieses Verses zu sehen, diese im Bereich „Übersetzung“ herunterladen.
+▶ Listen from here	▶ Ab hier anhören
+Radio and audio translation	Radio und Hörübersetzung
+Back 30 s	30 Sek. zurück
+Forward 30 s	30 Sek. vor
+Incomplete data	Unvollständige Daten
+Download failed	Download fehlgeschlagen
+Based on your GPS location	Basierend auf dem GPS-Standort
+Based on the centre of {0}	Basierend auf dem Zentrum von {0}
+This device has no compass sensor	Dieses Gerät hat keinen Kompasssensor
+Waiting for compass…	Warten auf Kompass…
+You are facing the qibla	Blickrichtung zur Qibla
+Turn the phone {0}	Handy {0} drehen
+Qibla bearing: {0}° (clockwise from north)	Qibla-Richtung: {0}° (im Uhrzeigersinn ab Norden)
+Find the exact qibla for where I am	Genaue Qibla für meinen Standort ermitteln
+Refresh location	Standort aktualisieren
+Location: %.4f, %.4f · ±%d m	Standort: %.4f, %.4f · ±%d m
+Back to the centre of {0}	Zurück zum Zentrum von {0}
+Compass accuracy is low. Calibrate by moving the phone in a figure 8; keep it away from metal objects and magnetic cases.	Die Kompassgenauigkeit ist gering. Zum Kalibrieren das Handy in einer Acht bewegen; von Metallgegenständen und magnetischen Hüllen fernhalten.
+Hold the phone flat. When the black Kaaba mark lines up with the arrow at the top, you are facing the qibla. If you are somewhere else, use the button above to get the exact bearing from your GPS location.	Das Handy flach halten. Wenn die schwarze Kaaba-Markierung mit dem Pfeil oben übereinstimmt, zeigt die Blickrichtung zur Qibla. An einem anderen Ort liefert die Schaltfläche oben die genaue Richtung anhand des GPS-Standorts.
+The Holy Qur'an	Der Heilige Koran
+Translation not downloaded yet	Übersetzung noch nicht heruntergeladen
+The {0} translation is downloaded once; after that you can read and search it offline.	Die Übersetzung ({0}) wird einmalig heruntergeladen; danach ist sie offline lesbar und durchsuchbar.
+Downloading…	Wird heruntergeladen…
+Download failed. Check your internet connection.	Download fehlgeschlagen. Internetverbindung prüfen.
+Download translation	Übersetzung herunterladen
+Search the translation (e.g. patience)	In der Übersetzung suchen (z. B. Geduld)
+Clear	Löschen
+No results	Keine Ergebnisse
+Found in more than 500 verses; showing the first 500	In mehr als 500 Versen gefunden; die ersten 500 werden angezeigt
+Found in {0} verses	In {0} Versen gefunden
+Continue where you left off	Weiterlesen
+ · verse {0}	 · Vers {0}
+{0} verses	{0} Verse
+Surah {0} · {1} verses	Sure {0} · {1} Verse
+Location	Ort
+Official JAKIM (Malaysia) prayer times	Offizielle Gebetszeiten von JAKIM (Malaysia)
+Diyanet prayer times	Diyanet-Gebetszeiten
+Change	Ändern
+Adhan when the time begins	Adhan bei Beginn der Gebetszeit
+Plays the adhan with the notification for the prayers enabled above (except sunrise). Silent when the phone is muted.	Spielt den Adhan zur Benachrichtigung für die oben aktivierten Gebete (außer Sonnenaufgang). Stumm, wenn das Handy lautlos ist.
+When should we notify you?	Wann soll benachrichtigt werden?
+On time	Pünktlich
+{0} min before	{0} Min. vorher
+Notifications are turned off. Allow them so reminders can appear.	Benachrichtigungen sind ausgeschaltet. Bitte erlauben, damit Erinnerungen erscheinen können.
+Allow	Erlauben
+Reminders may be a few minutes late. Turn on the "Alarms & reminders" permission for exact timing.	Erinnerungen können sich um einige Minuten verspäten. Für exakte Zeiten die Berechtigung „Wecker & Erinnerungen“ aktivieren.
+Open setting	Einstellung öffnen
+Home screen widget	Startbildschirm-Widget
+See the next prayer and the time left on your home screen, without opening the app.	Das nächste Gebet und die verbleibende Zeit auf dem Startbildschirm sehen, ohne die App zu öffnen.
+Add to home screen	Zum Startbildschirm hinzufügen
+To add it, long-press an empty area of the home screen and choose Namaz Vaktim under "Widgets".	Zum Hinzufügen lange auf eine freie Stelle des Startbildschirms drücken und unter „Widgets“ Namaz Vaktim wählen.
+Theme	Design
+Selected	Ausgewählt
+Lock screen	Sperrbildschirm
+Countdown on the lock screen	Countdown auf dem Sperrbildschirm
+The time left until the next prayer is shown as an ongoing notification on the lock screen and in the notification shade.	Die verbleibende Zeit bis zum nächsten Gebet wird als dauerhafte Benachrichtigung auf dem Sperrbildschirm und in der Benachrichtigungsleiste angezeigt.
+Verse audio	Vers-Audio
+About	Über
+Created by Ali ÇOLAKEL	Erstellt von Ali ÇOLAKEL
+Prayer times: Diyanet (all countries, via ezanvakti.emushaf.net); JAKIM e-Solat for Malaysia. Data is stored on the device.\n\nTranslations: Diyanet Vakfı, Saheeh International, Abdullah Basmeih (downloaded from the open quran-api repository).\n\nVerse audio: everyayah.com. Word meanings: quran.com, quranwbw.com. Place coordinates: Open-Meteo. Nearby mosques: OpenStreetMap data.	Gebetszeiten: Diyanet (alle Länder, über ezanvakti.emushaf.net); JAKIM e-Solat für Malaysia. Die Daten werden auf dem Gerät gespeichert.\n\nÜbersetzungen: Diyanet Vakfı, Saheeh International, Abdullah Basmeih (aus dem offenen quran-api-Repository geladen).\n\nVers-Audio: everyayah.com. Wortbedeutungen: quran.com. Ortskoordinaten: Open-Meteo. Moscheen in der Nähe: OpenStreetMap-Daten.
+Plain Light	Schlicht Hell
+Airy, white and green	Luftig, weiß und grün
+Plain Dark	Schlicht Dunkel
+Dark, for night use	Dunkel, für die Nacht
+Iznik Tile	Iznik-Fliese
+Turquoise with a geometric star pattern	Türkis mit geometrischem Sternmuster
+Calligraphic	Kalligrafisch
+Cream paper, ink and basmala	Cremefarbenes Papier, Tinte und Basmala
+Ottoman	Osmanisch
+Burgundy with a cintamani pattern	Bordeauxrot mit Çintamani-Muster
+Arabian	Arabisch
+Midnight blue, emerald and arabesque	Mitternachtsblau, Smaragd und Arabeske
+Duas and Dhikr	Bittgebete und Dhikr
+Hisnul Muslim · morning–evening adhkar and daily duas	Hisnul Muslim · Morgen- und Abend-Adhkar, tägliche Bittgebete
+Hisnul Muslim · {0} chapters · {1} duas	Hisnul Muslim · {0} Kapitel · {1} Bittgebete
+Search chapters	Kapitel suchen
+{0} duas	{0} Bittgebete
+✓ Done	✓ Fertig
+{0} / {1} · tap to count	{0} / {1} · zum Zählen tippen
+PRONUNCIATION	AUSSPRACHE
+MEANING	BEDEUTUNG
+Duas: Hisnul Muslim (Sa'id b. Ali al-Qahtani); meanings and transliterations were prepared for this app. Turkish-script Qur'an text: alperenugus/Kuran (CC BY 4.0).	Bittgebete: Hisnul Muslim (Sa'id b. Ali al-Qahtani); Bedeutungen und Umschrift wurden für diese App erstellt. Korantext in türkischer Schreibweise: alperenugus/Kuran (CC BY 4.0).
+On	Ein
+Off	Aus
+This app was made solely as sadaqah jariyah (ongoing charity)	Diese App wurde ausschließlich als Sadaqa dschāriya (fortdauernde Spende) erstellt
+Press and hold a row, then drag to reorder.	Zeile gedrückt halten und ziehen, um die Reihenfolge zu ändern.
+Time left until Ramadan	Zeit bis zum Ramadan
+Starts	Beginn
+First day	Erster Tag
+Ramadan timetable · {0}	Ramadan-Zeitplan · {0}
+Times marked ≈ are calculated from the sun's position (±1 min). They are replaced by the official times once those are published.	Mit ≈ markierte Zeiten sind aus dem Sonnenstand berechnet (±1 Min.). Sie werden durch die offiziellen Zeiten ersetzt, sobald diese veröffentlicht sind.
+Khatm tracker	Khatm-Verfolgung
+{0} khatms	{0} Khatms
+You can run several khatms at once. The khatm you open with "Read in mushaf" advances by itself as you turn pages; mark the others with the buttons.	Sie können mehrere Khatms gleichzeitig führen. Der mit „Im Mushaf lesen“ geöffnete Khatm rückt beim Umblättern von selbst vor; die anderen markieren Sie mit den Schaltflächen.
+Khatm {0}	Khatm {0}
+Advancing in mushaf	Läuft im Mushaf
+Completed ✓ · {0}	Abgeschlossen ✓ · {0}
+Page {0} / {1} · Juz {2} · {3}%	Seite {0} / {1} · Dschuz {2} · {3}%
+Started: {0}	Begonnen: {0}
+Left: {0} pages	Übrig: {0} Seiten
+At this pace, finishes: {0}	Bei diesem Tempo fertig am: {0}
++1 page	+1 Seite
++1 juz	+1 Dschuz
+Set page	Seite eingeben
+Read in mushaf	Im Mushaf lesen
+Delete	Löschen
+Start again	Neu beginnen
++ Start a new khatm	+ Neuen Khatm beginnen
+New khatm	Neuer Khatm
+Name (e.g. Ramadan khatm)	Name (z. B. Ramadan-Khatm)
+Start	Starten
+Cancel	Abbrechen
+Last page you read	Zuletzt gelesene Seite
+Page (0–{0})	Seite (0–{0})
+Save	Speichern
+Delete this khatm?	Diesen Khatm löschen?
+This khatm's progress will be deleted and cannot be restored.	Der Fortschritt dieses Khatms wird gelöscht und kann nicht wiederhergestellt werden.
+Track several khatms at the same time	Mehrere Khatms gleichzeitig verfolgen
+time left	verbleibend
+Time left	Verbleibend
+Widget and lock screen	Widget: Start- und Sperrbildschirm
+Lock: on	Sperre: an
+Lock: off	Sperre: aus
+HOME SCREEN	STARTBILDSCHIRM
+LOCK SCREEN	SPERRBILDSCHIRM
+Widget background: {0}	Widget-Hintergrund: {0}
+✓ Target reached: {0}	✓ Ziel erreicht: {0}
