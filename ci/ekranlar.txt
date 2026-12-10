@@ -1,5 +1,4 @@
-kesfet|6|-testSekme 3
-kaza|6|-testSekme 3 -testKesfet 10 -kaza_0 365 -kaza_1 365 -kaza_2 364 -kaza_3 365 -kaza_4 365 -kaza_5 365 -kaza_6 12 -kazaKilinan_2 1
+kaza|8|-testSekme 3 -testKesfet 10
+kaza-dolu|8|-testSekme 3 -testKesfet 10 -kaza_0 365 -kaza_1 364 -kaza_6 12 -kazaKilinan_1 1
 esma|6|-testSekme 3 -testKesfet 11
-esma-en|6|-testSekme 3 -testKesfet 11 -dil en
-kaza-ar|6|-testSekme 3 -testKesfet 10 -dil ar
+kaza-ru|6|-testSekme 3 -testKesfet 10 -dil ru

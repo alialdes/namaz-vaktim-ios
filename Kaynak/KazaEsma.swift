@@ -7,15 +7,11 @@ import UIKit
 private let KAZA_ORUC = 6
 
 private func kazaAdi(_ i: Int) -> String {
-    switch i {
-    case 0: return c("Sabah", "Fajr")
-    case 1: return c("Öğle", "Dhuhr")
-    case 2: return c("İkindi", "Asr")
-    case 3: return c("Akşam", "Maghrib")
-    case 4: return c("Yatsı", "Isha")
-    case 5: return c("Vitir", "Witr")
-    default: return c("Oruç", "Fast")
-    }
+    if i == 5 { return c("Vitir", "Witr") }
+    if i > 5 { return c("Oruç", "Fast") }
+    if i == 0 && Ayar.s.dil == "tr" { return "Sabah" }
+    // Vakit adları listesinde güneş de bulunduğu için ilk vakitten sonrası bir kayar.
+    return VAKIT_ADLARI[i == 0 ? 0 : i + 1]
 }
 
 struct KazaEkrani: View {
@@ -218,8 +214,8 @@ struct EsmaEkrani: View {
                                     .fixedSize(horizontal: false, vertical: true)
                             }
                             .frame(maxWidth: .infinity, alignment: .leading)
-                            Text(e.arapca).font(.system(size: 26)).foregroundColor(Yesil)
-                                .lineLimit(1).minimumScaleFactor(0.5).frame(maxWidth: 130, alignment: .trailing)
+                            Text(e.arapca).font(.system(size: 24)).foregroundColor(Yesil)
+                                .lineLimit(1).fixedSize()
                         }
                         .padding(.horizontal, 16).padding(.vertical, 11)
                         Ayirici()
