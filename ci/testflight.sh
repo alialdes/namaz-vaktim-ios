@@ -35,4 +35,4 @@ PLIST
 xcodebuild -exportArchive -archivePath cikti/NamazVaktim.xcarchive -exportOptionsPlist "$RUNNER_TEMP/export.plist" \
   -exportPath cikti/yukleme "${YETKI[@]}" > yukleme.log 2>&1 || { grep -E "error|Error" yukleme.log | sort -u | head -40; tail -25 yukleme.log; exit 1; }
 tail -5 yukleme.log
-echo "TestFlight'a yuklendi: surum 1.5 ($SAYI)"
+echo "TestFlight'a yuklendi: surum 1.6 ($SAYI)"
