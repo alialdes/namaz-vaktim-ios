@@ -92,7 +92,7 @@ struct AyarlarEkrani: View {
         AcilirBolum(ikon: "book", ad: c("Yazılı meal", "Written translation"), ozet: mealBilgi(ayar.meal).ad) {
             VStack(spacing: 8) {
                 ForEach(MEALLER) { m in
-                    Secenek(ad: m.ad, alt: m.kod == "tr" ? "Türkçe" : (m.kod == "en" ? "English" : "Bahasa Melayu"), secili: ayar.meal == m.kod) {
+                    Secenek(ad: m.ad, alt: MEAL_DILLERI[m.kod] ?? "", secili: ayar.meal == m.kod) {
                         ayar.meal = m.kod
                     }
                 }

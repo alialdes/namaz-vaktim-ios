@@ -56,7 +56,7 @@ final class Ayar: ObservableObject {
         ulkeAdTr = ud.string(forKey: "ulkeAdTr") ?? "Türkiye"
         ulkeAdEn = ud.string(forKey: "ulkeAdEn") ?? "Türkiye"
         tema = ud.integer(forKey: "tema")
-        meal = ud.string(forKey: "meal") ?? (d == "tr" ? "tr" : "en")
+        meal = ud.string(forKey: "meal") ?? (MEAL_DILLERI[d] != nil ? d : "en")
         Ceviri.yukle(d)
         konum = konumOku()
     }
@@ -491,8 +491,13 @@ struct MealBilgi: Identifiable {
 let MEALLER = [
     MealBilgi(kod: "tr", ad: "Diyanet Vakfı", kisa: "Diyanet Vakfı", surum: "tur-diyanetvakfi", dosya: "meal_tdv.json"),
     MealBilgi(kod: "en", ad: "Saheeh International", kisa: "Saheeh Intl.", surum: "eng-ummmuhammad", dosya: "meal_en.json"),
-    MealBilgi(kod: "ms", ad: "Abdullah Basmeih (Bahasa Melayu)", kisa: "Basmeih", surum: "msa-abdullahmuhamma", dosya: "meal_ms.json")
+    MealBilgi(kod: "de", ad: "Bubenheim & Elyas", kisa: "Bubenheim", surum: "deu-frankbubenheima", dosya: "meal_de.json"),
+    MealBilgi(kod: "ru", ad: "Эльмир Кулиев", kisa: "Кулиев", surum: "rus-elmirkuliev", dosya: "meal_ru.json"),
+    MealBilgi(kod: "ar", ad: "التفسير الميسر", kisa: "الميسر", surum: "ara-kingfahadquranc", dosya: "meal_ar.json")
 ]
+
+/// Meal dilinin kendi dilindeki adı.
+let MEAL_DILLERI = ["tr": "Türkçe", "en": "English", "de": "Deutsch", "ru": "Русский", "ar": "العربية"]
 
 func mealBilgi(_ kod: String) -> MealBilgi { MEALLER.first { $0.kod == kod } ?? MEALLER[0] }
 

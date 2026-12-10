@@ -1,14 +1,8 @@
-mushaf-tr|12|-testSekme 2 -kuranArapca YES -mushafSayfa 3
-mushaf-medine|12|-testSekme 2 -kuranArapca YES -mushafSayfa 50 -mushafHat 0
-meal|25|-testSekme 2 -testMeal 1
-sure|10|-testSekme 2 -testSure 36
-camiler|6|-testSekme 3 -testKesfet 1
-radyo|6|-testSekme 3 -testKesfet 2
 hicri|6|-testSekme 3 -testKesfet 3
-seslimeal|8|-testSekme 3 -testKesfet 4
-zikir|6|-testSekme 3 -testKesfet 5
-ramazan|6|-testSekme 3 -testKesfet 6
-cizelge|6|-testSekme 3 -testKesfet 7
-dualar|6|-testSekme 3 -testKesfet 8
-hatim|6|-testSekme 3 -testKesfet 9
-arapca|8|-testSekme 3 -dil ar
+meal-de|25|-testSekme 2 -testMeal 1 -meal de
+sure-de|10|-testSekme 2 -testSure 36 -meal de
+meal-ru|25|-testSekme 2 -testMeal 1 -meal ru
+sure-ru|10|-testSekme 2 -testSure 36 -meal ru
+meal-ar|25|-testSekme 2 -testMeal 1 -meal ar
+sure-ar|10|-testSekme 2 -testSure 36 -meal ar
+ayarlar|6|-testSekme 4
