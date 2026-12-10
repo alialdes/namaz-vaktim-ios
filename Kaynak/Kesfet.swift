@@ -865,10 +865,9 @@ private let RAMAZAN_UZUNLUGU: [Int: Int] = [1448: 29]
 /// Ümmü'l-Kurâ hesabı; Diyanet'in bildirdiği hicri tarihlere göre gün kaydırması uygulanır.
 final class HicriHesap {
     private let takvim: Calendar
-    private let kok: Date = tarihYap(2000, 1, 1)
-    /// (gün, kaydırma): Diyanet'in bildirdiği hicri tarihlerle hesabın farkı.
-    /// Ay başları aydan aya değişebildiği için her gün ayrı tutulur.
-    private var capalar: [(Int, Int)] = []
+    /// Ay anahtarı (yıl*12 + ay-1) -> Diyanet'in ay başı ile hesabın ay başı arasındaki gün farkı.
+    /// Diyanet'te bir ay 30, hesapta 29 çekebildiği için kaydırma ay ay tutulur.
+    private var kaymalar: [Int: Int] = [:]
 
     init(_ diyanetBugun: String?, _ gunler: [Gun] = []) {
         var t = Calendar(identifier: .islamicUmmAlQura)
@@ -878,52 +877,71 @@ final class HicriHesap {
         for g in gunler { ekle(g.hicriKisa, g.tarih) }
     }
 
-    private func gunNo(_ t: Date) -> Int { gunFarki(kok, t) }
-
     private func ekle(_ hicri: String?, _ tarih: Date) {
         guard let h = hicri else { return }
         let p = h.split(separator: ".").compactMap { Int($0.trimmingCharacters(in: .whitespaces)) }
-        if p.count != 3 { return }
-        let fark = gunFarki(hamMiladi(p[2], p[1], p[0]), tarih)
-        if fark >= -2 && fark <= 2 { capalar.append((gunNo(tarih), fark)) }
+        if p.count != 3 || p[0] < 1 || p[0] > 30 || p[1] < 1 || p[1] > 12 { return }
+        // Diyanet'e göre bu ayın ilk günü.
+        let ayBasi = gunEkle(gunBasi(tarih), -(p[0] - 1))
+        let fark = gunFarki(hamAyBasi(p[2], p[1]), ayBasi)
+        if fark >= -2 && fark <= 2 { kaymalar[p[2] * 12 + p[1] - 1] = fark }
     }
 
-    /// Verilen güne en yakın bilinen günün kaydırması.
-    private func kaydir(_ t: Date) -> Int {
-        let g = gunNo(t)
+    /// Bilinen en yakın ayın kaydırması.
+    private func kayma(_ yil: Int, _ ay: Int) -> Int {
+        let k = yil * 12 + ay - 1
+        if let v = kaymalar[k] { return v }
         var enYakin = Int.max
         var sonuc = 0
-        for cp in capalar {
-            let uzaklik = abs(cp.0 - g)
-            if uzaklik < enYakin {
+        for (anahtar, deger) in kaymalar {
+            let uzaklik = abs(anahtar - k)
+            if uzaklik < enYakin || (uzaklik == enYakin && anahtar < k) {
                 enYakin = uzaklik
-                sonuc = cp.1
+                sonuc = deger
             }
         }
         return sonuc
     }
 
-    private func hamMiladi(_ yil: Int, _ ay: Int, _ gun: Int) -> Date {
-        let b = DateComponents(year: yil, month: ay, day: gun, hour: 12)
+    private func hamAyBasi(_ yil: Int, _ ay: Int) -> Date {
+        let b = DateComponents(year: yil, month: ay, day: 1, hour: 12)
         guard let d = takvim.date(from: b) else { return gunBasi() }
         return gunBasi(d)
     }
 
-    /// Hicri tarihin miladi günü (gün başı).
-    func miladi(_ yil: Int, _ ay: Int, _ gun: Int) -> Date {
+    private func ayBasi(_ yil: Int, _ ay: Int) -> Date {
         // Diyanet'in ilan ettiği Ramazan başlangıçları (hesap bir gün şaşabildiği için elle).
-        if ay == 9, let r = RAMAZAN_BASI[yil] { return gunEkle(r, gun - 1) }
-        if ay == 10, let r = RAMAZAN_BASI[yil], let u = RAMAZAN_UZUNLUGU[yil] { return gunEkle(r, u + gun - 1) }
-        let h = hamMiladi(yil, ay, gun)
-        return gunEkle(h, kaydir(h))
+        if ay == 9, let r = RAMAZAN_BASI[yil] { return r }
+        if ay == 10, let r = RAMAZAN_BASI[yil], let u = RAMAZAN_UZUNLUGU[yil] { return gunEkle(r, u) }
+        return gunEkle(hamAyBasi(yil, ay), kayma(yil, ay))
     }
 
-    /// (yıl, ay 1-12, gün)
+    /// Hicri tarihin miladi günü (gün başı).
+    func miladi(_ yil: Int, _ ay: Int, _ gun: Int) -> Date {
+        gunEkle(ayBasi(yil, ay), gun - 1)
+    }
+
+    /// (yıl, ay 1-12, gün). Ay başlarından bulunur; böylece miladi() ile her zaman tutarlıdır.
     func hicri(_ tarih: Date) -> (Int, Int, Int) {
         let gun = gunBasi(tarih)
-        let ogle = gunEkle(gun, -kaydir(gun)).addingTimeInterval(12 * 3600)
-        let b = takvim.dateComponents([.year, .month, .day], from: ogle)
-        return (b.year ?? 0, b.month ?? 1, b.day ?? 1)
+        let b = takvim.dateComponents([.year, .month], from: gun.addingTimeInterval(12 * 3600))
+        var yil = b.year ?? 0
+        var ay = b.month ?? 1
+        for _ in 0..<4 {
+            let bas = ayBasi(yil, ay)
+            if gun < bas {
+                if ay == 1 { yil -= 1; ay = 12 } else { ay -= 1 }
+                continue
+            }
+            let sy = ay == 12 ? yil + 1 : yil
+            let sa = ay == 12 ? 1 : ay + 1
+            if gun >= ayBasi(sy, sa) {
+                yil = sy; ay = sa
+                continue
+            }
+            return (yil, ay, gunFarki(bas, gun) + 1)
+        }
+        return (yil, ay, max(1, min(30, gunFarki(ayBasi(yil, ay), gun) + 1)))
     }
 
     func ayUzunlugu(_ yil: Int, _ ay: Int) -> Int {
