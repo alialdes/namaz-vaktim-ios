@@ -1,8 +1,5 @@
-hicri|6|-testSekme 3 -testKesfet 3
-meal-de|25|-testSekme 2 -testMeal 1 -meal de
-sure-de|10|-testSekme 2 -testSure 36 -meal de
-meal-ru|25|-testSekme 2 -testMeal 1 -meal ru
-sure-ru|10|-testSekme 2 -testSure 36 -meal ru
-meal-ar|25|-testSekme 2 -testMeal 1 -meal ar
-sure-ar|10|-testSekme 2 -testSure 36 -meal ar
-ayarlar|6|-testSekme 4
+kesfet|6|-testSekme 3
+kaza|6|-testSekme 3 -testKesfet 10 -kaza_0 365 -kaza_1 365 -kaza_2 364 -kaza_3 365 -kaza_4 365 -kaza_5 365 -kaza_6 12 -kazaKilinan_2 1
+esma|6|-testSekme 3 -testKesfet 11
+esma-en|6|-testSekme 3 -testKesfet 11 -dil en
+kaza-ar|6|-testSekme 3 -testKesfet 10 -dil ar

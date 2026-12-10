@@ -324,3 +324,25 @@ Long-press the lock screen, tap Customize and add Namaz Vaktim to the widget are
 Reminders are scheduled in advance. Open the app every few days so the following days are scheduled too.	Напоминания планируются заранее. Открывайте приложение раз в несколько дней, чтобы были запланированы и следующие дни.
 Location access is off. Allow location for this app in Settings.	Доступ к геопозиции выключен. Разрешите его для приложения в Настройках.
 Open Settings	Открыть Настройки
+Qada tracker	Учёт каза
+Missed prayers and fasts to make up	Пропущенные намазы и посты для восполнения
+Count the prayers and fasts you are making up	Считайте восполняемые намазы и посты
+Asma ul-Husna	Прекрасные имена Аллаха
+The 99 beautiful names of Allah and their meanings	99 прекрасных имён Аллаха и их значения
+Search a name or meaning	Поиск имени или значения
+No results found.	Ничего не найдено.
+Witr	Витр
+Fast	Пост
+Prayers left	Осталось намазов
+Made up	Восполнено
+Fasts left	Осталось постов
+Add in bulk	Добавить сразу
+Fasted	Постился
+Prayed	Совершил
+Set	Ввести
+remaining count	осталось
+Number of days	Количество дней
+Count	Количество
+Add	Добавить
+The number of days you enter is added to the five daily prayers and witr. One year is 365 days.	Введённое число дней добавляется к пяти ежедневным намазам и витру. В году 365 дней.
+Tap "Prayed" for each prayer you make up; the remaining count goes down by one. You can also type the counts with "Set".	Нажимайте «Совершил» за каждый восполненный намаз — остаток уменьшится на один. Числа можно также ввести через «Ввести».

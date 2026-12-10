@@ -324,3 +324,25 @@ Long-press the lock screen, tap Customize and add Namaz Vaktim to the widget are
 Reminders are scheduled in advance. Open the app every few days so the following days are scheduled too.	تُجدول التذكيرات مسبقًا. افتح التطبيق كل بضعة أيام لتُجدول الأيام التالية أيضًا.
 Location access is off. Allow location for this app in Settings.	الوصول إلى الموقع متوقف. اسمح لهذا التطبيق بالموقع من الإعدادات.
 Open Settings	فتح الإعدادات
+Qada tracker	متابعة القضاء
+Missed prayers and fasts to make up	الصلوات والصيام الواجب قضاؤها
+Count the prayers and fasts you are making up	عُدَّ الصلوات والصيام التي تقضيها
+Asma ul-Husna	أسماء الله الحسنى
+The 99 beautiful names of Allah and their meanings	أسماء الله الحسنى التسعة والتسعون ومعانيها
+Search a name or meaning	ابحث عن اسم أو معنى
+No results found.	لا توجد نتائج.
+Witr	الوتر
+Fast	الصيام
+Prayers left	صلوات متبقية
+Made up	تم قضاؤه
+Fasts left	صيام متبقٍ
+Add in bulk	إضافة جماعية
+Fasted	صمت
+Prayed	صليت
+Set	إدخال
+remaining count	العدد المتبقي
+Number of days	عدد الأيام
+Count	العدد
+Add	إضافة
+The number of days you enter is added to the five daily prayers and witr. One year is 365 days.	يُضاف عدد الأيام الذي تدخله إلى الصلوات الخمس والوتر. السنة 365 يومًا.
+Tap "Prayed" for each prayer you make up; the remaining count goes down by one. You can also type the counts with "Set".	اضغط «صليت» لكل صلاة تقضيها فينقص العدد المتبقي واحدًا. يمكنك أيضًا كتابة الأعداد عبر «إدخال».

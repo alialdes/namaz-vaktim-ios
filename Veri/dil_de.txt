@@ -324,3 +324,25 @@ Long-press the lock screen, tap Customize and add Namaz Vaktim to the widget are
 Reminders are scheduled in advance. Open the app every few days so the following days are scheduled too.	Erinnerungen werden im Voraus geplant. Öffnen Sie die App alle paar Tage, damit auch die folgenden Tage geplant werden.
 Location access is off. Allow location for this app in Settings.	Der Standortzugriff ist deaktiviert. Erlauben Sie dieser App den Standort in den Einstellungen.
 Open Settings	Einstellungen öffnen
+Qada tracker	Qada-Zähler
+Missed prayers and fasts to make up	Nachzuholende Gebete und Fastentage
+Count the prayers and fasts you are making up	Nachgeholte Gebete und Fastentage zählen
+Asma ul-Husna	Asma ul-Husna
+The 99 beautiful names of Allah and their meanings	Die 99 schönsten Namen Allahs und ihre Bedeutungen
+Search a name or meaning	Namen oder Bedeutung suchen
+No results found.	Keine Ergebnisse gefunden.
+Witr	Witr
+Fast	Fasten
+Prayers left	Offene Gebete
+Made up	Nachgeholt
+Fasts left	Offene Fastentage
+Add in bulk	Mehrere hinzufügen
+Fasted	Gefastet
+Prayed	Gebetet
+Set	Eingeben
+remaining count	offene Anzahl
+Number of days	Anzahl der Tage
+Count	Anzahl
+Add	Hinzufügen
+The number of days you enter is added to the five daily prayers and witr. One year is 365 days.	Die eingegebene Anzahl Tage wird zu den fünf täglichen Gebeten und Witr addiert. Ein Jahr hat 365 Tage.
+Tap "Prayed" for each prayer you make up; the remaining count goes down by one. You can also type the counts with "Set".	Tippen Sie für jedes nachgeholte Gebet auf „Gebetet“; die offene Anzahl sinkt um eins. Mit „Eingeben“ können Sie die Zahlen auch direkt eintragen.

@@ -25,7 +25,7 @@ private struct KesfetOge {
 }
 
 /// Varsayılan menü sırası (alt sayfa numaraları).
-private let KESFET_HEPSI: [Int] = [1, 3, 2, 4, 8, 9, 5, 6, 7]
+private let KESFET_HEPSI: [Int] = [1, 3, 2, 4, 8, 11, 9, 10, 5, 6, 7]
 
 private func kesfetOgesi(_ hedef: Int) -> KesfetOge {
     switch hedef {
@@ -47,6 +47,12 @@ private func kesfetOgesi(_ hedef: Int) -> KesfetOge {
     case 9:
         return KesfetOge(hedef: 9, ikon: "book", ad: c("Hatim takibi", "Khatm tracker"),
                          alt: c("Birden çok hatmi aynı anda takip edin", "Track several khatms at the same time"))
+    case 10:
+        return KesfetOge(hedef: 10, ikon: "checklist", ad: c("Kaza takibi", "Qada tracker"),
+                         alt: c("Kaza namazlarını ve oruçları sayın", "Count the prayers and fasts you are making up"))
+    case 11:
+        return KesfetOge(hedef: 11, ikon: "sparkles", ad: c("Esmaü'l-Hüsna", "Asma ul-Husna"),
+                         alt: c("Allah'ın 99 güzel ismi ve anlamları", "The 99 beautiful names of Allah and their meanings"))
     case 5:
         return KesfetOge(hedef: 5, ikon: "circle.grid.3x3", ad: c("Zikirmatik", "Dhikr counter"),
                          alt: c("Tesbih sayacı, hedef ve titreşim", "Tasbih counter with targets and vibration"))
@@ -119,6 +125,8 @@ struct KesfetEkrani: View {
             case 7: CizelgeEkrani(konum: konum, onGeri: geri)
             case 8: DualarEkrani(onGeri: geri)
             case 9: HatimEkrani(onGeri: geri)
+            case 10: KazaEkrani(onGeri: geri)
+            case 11: EsmaEkrani(onGeri: geri)
             default: menu
             }
         }
