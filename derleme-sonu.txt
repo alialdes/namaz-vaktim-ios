@@ -1,0 +1,40 @@
+
+CodeSign /Users/runner/work/namaz-vaktim-ios/namaz-vaktim-ios/cikti/Build/Products/Debug-iphonesimulator/NamazVaktim.app/NamazVaktim.debug.dylib (in target 'NamazVaktim' from project 'NamazVaktim')
+    cd /Users/runner/work/namaz-vaktim-ios/namaz-vaktim-ios
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - --timestamp\=none --generate-entitlement-der /Users/runner/work/namaz-vaktim-ios/namaz-vaktim-ios/cikti/Build/Products/Debug-iphonesimulator/NamazVaktim.app/NamazVaktim.debug.dylib
+
+CodeSign /Users/runner/work/namaz-vaktim-ios/namaz-vaktim-ios/cikti/Build/Products/Debug-iphonesimulator/NamazVaktim.app/__preview.dylib (in target 'NamazVaktim' from project 'NamazVaktim')
+    cd /Users/runner/work/namaz-vaktim-ios/namaz-vaktim-ios
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - --timestamp\=none --generate-entitlement-der /Users/runner/work/namaz-vaktim-ios/namaz-vaktim-ios/cikti/Build/Products/Debug-iphonesimulator/NamazVaktim.app/__preview.dylib
+
+CodeSign /Users/runner/work/namaz-vaktim-ios/namaz-vaktim-ios/cikti/Build/Products/Debug-iphonesimulator/NamazVaktim.app (in target 'NamazVaktim' from project 'NamazVaktim')
+    cd /Users/runner/work/namaz-vaktim-ios/namaz-vaktim-ios
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - --entitlements /Users/runner/work/namaz-vaktim-ios/namaz-vaktim-ios/cikti/Build/Intermediates.noindex/NamazVaktim.build/Debug-iphonesimulator/NamazVaktim.build/NamazVaktim.app.xcent --timestamp\=none --generate-entitlement-der /Users/runner/work/namaz-vaktim-ios/namaz-vaktim-ios/cikti/Build/Products/Debug-iphonesimulator/NamazVaktim.app
+
+ValidateEmbeddedBinary /Users/runner/work/namaz-vaktim-ios/namaz-vaktim-ios/cikti/Build/Products/Debug-iphonesimulator/NamazVaktim.app/PlugIns/NamazWidget.appex (in target 'NamazVaktim' from project 'NamazVaktim')
+    cd /Users/runner/work/namaz-vaktim-ios/namaz-vaktim-ios
+    /Applications/Xcode_16.4.app/Contents/Developer/usr/bin/embeddedBinaryValidationUtility /Users/runner/work/namaz-vaktim-ios/namaz-vaktim-ios/cikti/Build/Products/Debug-iphonesimulator/NamazVaktim.app/PlugIns/NamazWidget.appex -signing-cert - -info-plist-path /Users/runner/work/namaz-vaktim-ios/namaz-vaktim-ios/cikti/Build/Products/Debug-iphonesimulator/NamazVaktim.app/Info.plist
+
+RegisterExecutionPolicyException /Users/runner/work/namaz-vaktim-ios/namaz-vaktim-ios/cikti/Build/Products/Debug-iphonesimulator/NamazVaktim.app (in target 'NamazVaktim' from project 'NamazVaktim')
+    cd /Users/runner/work/namaz-vaktim-ios/namaz-vaktim-ios
+    builtin-RegisterExecutionPolicyException /Users/runner/work/namaz-vaktim-ios/namaz-vaktim-ios/cikti/Build/Products/Debug-iphonesimulator/NamazVaktim.app
+
+Validate /Users/runner/work/namaz-vaktim-ios/namaz-vaktim-ios/cikti/Build/Products/Debug-iphonesimulator/NamazVaktim.app (in target 'NamazVaktim' from project 'NamazVaktim')
+    cd /Users/runner/work/namaz-vaktim-ios/namaz-vaktim-ios
+    builtin-validationUtility /Users/runner/work/namaz-vaktim-ios/namaz-vaktim-ios/cikti/Build/Products/Debug-iphonesimulator/NamazVaktim.app -infoplist-subpath Info.plist
+
+Touch /Users/runner/work/namaz-vaktim-ios/namaz-vaktim-ios/cikti/Build/Products/Debug-iphonesimulator/NamazVaktim.app (in target 'NamazVaktim' from project 'NamazVaktim')
+    cd /Users/runner/work/namaz-vaktim-ios/namaz-vaktim-ios
+    /usr/bin/touch -c /Users/runner/work/namaz-vaktim-ios/namaz-vaktim-ios/cikti/Build/Products/Debug-iphonesimulator/NamazVaktim.app
+
+** BUILD SUCCEEDED **
+

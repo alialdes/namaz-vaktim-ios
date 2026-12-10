@@ -1,0 +1,3 @@
+Xcode 16.4
+Build version 16F6
+    iPhone 16 (565DED02-59D6-4021-88CA-21B8BEF5F415) (Shutdown) 
