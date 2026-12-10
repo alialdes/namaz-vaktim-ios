@@ -41,6 +41,7 @@ targets:
         UIAppFonts: [hafs.ttf, turk.ttf]
         UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
         UIBackgroundModes: [audio]
+        UIRequiresFullScreen: true
         ITSAppUsesNonExemptEncryption: false
         NSLocationWhenInUseUsageDescription: Kıble yönünü bulunduğunuz yere göre hesaplamak için konumunuz kullanılır.
   NamazWidget:
