@@ -14,9 +14,12 @@ which xcodegen >/dev/null 2>&1 || brew install xcodegen >/dev/null 2>&1
 xcodegen generate
 SAYI=$((100 + GITHUB_RUN_NUMBER))
 
+# Arşiv geçici (ad-hoc) imzayla alınır: geliştirme profili kayıtlı cihaz ister, hesapta cihaz yok.
+# Yetkiler (uygulama grubu) arşive işlenir; asıl dağıtım imzası dışa aktarmada atılır.
 xcodebuild -project NamazVaktim.xcodeproj -scheme NamazVaktim -configuration Release \
   -destination "generic/platform=iOS" -archivePath cikti/NamazVaktim.xcarchive \
-  "${YETKI[@]}" DEVELOPMENT_TEAM="$TEAM_ID" CODE_SIGN_STYLE=Automatic CURRENT_PROJECT_VERSION="$SAYI" \
+  DEVELOPMENT_TEAM="$TEAM_ID" CODE_SIGN_STYLE=Manual CODE_SIGN_IDENTITY=- PROVISIONING_PROFILE_SPECIFIER= \
+  AD_HOC_CODE_SIGNING_ALLOWED=YES CURRENT_PROJECT_VERSION="$SAYI" \
   archive > arsiv.log 2>&1 || { grep -E "error:" arsiv.log | sort -u | head -40; tail -25 arsiv.log; exit 1; }
 
 cat > "$RUNNER_TEMP/export.plist" <<PLIST
